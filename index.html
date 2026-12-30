@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"> 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f8e9e9">
 <meta name="description" content="ABR Flowers - Beautiful fresh flower bouquets, artificial flowers, birthday combos and customised floral gifts in Nepal.">
@@ -3409,6 +3409,45 @@ $(document).ready(function() {
         }
 
     ];
+
+    /* ======================================
+   CATEGORY-CORRECT PRODUCT IMAGES
+   Each category gets the correct type
+   of flower photograph.
+====================================== */
+
+const categoryImageMap = {
+    single:
+    "https://cdn.kibrispdr.org/data/542/gambar-setangkai-bunga-mawar-kartun-5.jpg",
+
+    small:
+    "https://asset.bloomnation.com/c_fill%2Cd_vendor%3Aglobal%3Acatalog%3Aproduct%3Aimage.png%2Cf_auto%2Cfl_preserve_transparency%2Cg_auto%2Ch_700%2Cq_auto%2Cw_700/v1774004693/vendor/10243/catalog/product/2/0/20250128171414_file_6799106653417",
+
+    big:
+    "https://content2.flowwow-images.com/data/flowers/1000x1000/29/1739481758_45084729.jpg",
+
+    mixed:
+    "https://cdn.awsli.com.br/800x800/601/601454/produto/43542709/69ac272436.jpg",
+
+    artificial:
+    "https://artificialmerch.com/cdn/shop/products/WholesaleArtificialFlowersRosesforWedding_5_998x998.jpg?v=1655952880",
+
+    trendy:
+    "https://static.wixstatic.com/media/9ce675_5fbc18d9c5774b709987c2173125ebd0~mv2.jpg/v1/fill/w_980%2Ch_980%2Cq_90%2Cenc_avif%2Cquality_auto/9ce675_5fbc18d9c5774b709987c2173125ebd0~mv2.jpg",
+
+    birthday:
+    "https://giftedceylon.com/cdn/shop/files/ChatGPT_Image_May_30_2026_01_36_39_AM.png?v=1780090609&width=800",
+
+    gift:
+    "https://cdn.awsli.com.br/800x800/601/601454/produto/43542709/69ac272436.jpg"
+};
+
+/* Apply correct images to all products */
+products.forEach(function(product) {
+    if (categoryImageMap[product.category]) {
+        product.image = categoryImageMap[product.category];
+    }
+});
 
 
     /* ======================================
