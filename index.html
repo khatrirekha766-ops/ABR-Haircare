@@ -3,32 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#526b4d">
-<title>ABR Haircare | Your Hair, Our Care</title>
+<meta name="theme-color" content="#f8e9e9">
+<meta name="description" content="ABR Flowers - Beautiful fresh flower bouquets, artificial flowers, birthday combos and customised floral gifts in Nepal.">
+<title>ABR Flowers | Every Flower Tells a Story</title>
 
-<!-- Fonts -->
+<!-- GOOGLE FONTS -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- Font Awesome -->
+<!-- FONT AWESOME -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-<!-- jQuery -->
+<!-- JQUERY -->
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
 <style>
 :root {
-    --green: #526b4d;
-    --dark-green: #30452e;
-    --light-green: #e8eee3;
-    --cream: #faf8f1;
+    --rose: #c87986;
+    --deep-rose: #a95365;
+    --light-rose: #f8e9e9;
+    --blush: #fff5f3;
+    --cream: #fffaf5;
     --white: #ffffff;
-    --text: #293328;
-    --muted: #777d73;
-    --gold: #c39b62;
-    --border: #e8e8df;
-    --shadow: 0 12px 35px rgba(45,60,40,.09);
+    --green: #657d63;
+    --dark-green: #344b38;
+    --gold: #c6a16b;
+    --text: #46383a;
+    --muted: #8a7b7d;
+    --border: #f0dddd;
+    --shadow: 0 12px 35px rgba(150,85,100,.10);
     --radius: 18px;
 }
 
@@ -66,12 +70,12 @@ a {
 }
 
 img {
-    max-width: 100%;
     display: block;
+    max-width: 100%;
 }
 
 .container {
-    width: min(1180px, 92%);
+    width: min(1200px, 92%);
     margin: auto;
 }
 
@@ -81,11 +85,11 @@ img {
 
 .section-heading {
     text-align: center;
-    margin-bottom: 42px;
+    margin-bottom: 45px;
 }
 
-.section-heading span {
-    color: var(--green);
+.section-heading .small-title {
+    color: var(--rose);
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -94,82 +98,85 @@ img {
 
 .section-heading h2 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(30px, 4vw, 43px);
+    color: var(--text);
+    font-size: clamp(30px, 4vw, 44px);
     margin: 12px 0;
-    color: var(--dark-green);
 }
 
 .section-heading p {
-    color: var(--muted);
-    max-width: 580px;
+    max-width: 590px;
     margin: auto;
-    line-height: 1.8;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
 }
 
-.announcement {
-    background: var(--dark-green);
+.topbar {
+    background: var(--deep-rose);
     color: white;
     text-align: center;
     padding: 10px;
-    font-size: 12px;
+    font-size: 11px;
     letter-spacing: 1px;
 }
 
-.announcement i {
-    color: #e5c28f;
+.topbar i {
     margin: 0 7px;
+    color: #ffe5c7;
 }
 
-/* NAVIGATION */
+/* ======================================
+   HEADER AND NAVIGATION
+====================================== */
 
 header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(250,248,241,.96);
-    backdrop-filter: blur(14px);
+    background: rgba(255,250,245,.96);
+    backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--border);
 }
 
 .navbar {
-    min-height: 82px;
+    min-height: 85px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     gap: 20px;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 11px;
-    color: var(--dark-green);
+    gap: 10px;
 }
 
 .logo-symbol {
-    height: 47px;
-    width: 47px;
-    border: 1px solid var(--green);
+    height: 48px;
+    width: 48px;
     border-radius: 50%;
+    background: var(--light-rose);
+    color: var(--deep-rose);
     display: grid;
     place-items: center;
     font-family: 'Playfair Display', serif;
-    font-size: 19px;
-    font-weight: bold;
-    color: var(--green);
+    font-size: 18px;
+    border: 1px solid #e8c5ca;
 }
 
-.logo-text strong {
-    display: block;
+.logo-name {
     font-family: 'Playfair Display', serif;
-    font-size: 23px;
-    letter-spacing: 1px;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--deep-rose);
 }
 
-.logo-text small {
-    font-size: 9px;
-    letter-spacing: 3px;
+.logo-tagline {
+    display: block;
     color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 2.5px;
     text-transform: uppercase;
 }
 
@@ -180,132 +187,144 @@ header {
 }
 
 .nav-links a {
-    font-size: 13px;
-    font-weight: 600;
-    transition: .25s;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
 }
 
 .nav-links a:hover {
-    color: var(--green);
+    color: var(--rose);
 }
 
 .nav-actions {
     display: flex;
     align-items: center;
-    gap: 17px;
+    gap: 18px;
 }
 
-.icon-btn {
+.nav-icon {
     border: none;
     background: transparent;
-    color: var(--dark-green);
+    color: var(--deep-rose);
     font-size: 19px;
     position: relative;
 }
 
 .cart-count {
     position: absolute;
-    top: -10px;
-    right: -11px;
-    height: 18px;
+    top: -9px;
+    right: -10px;
     min-width: 18px;
+    height: 18px;
+    padding: 2px;
     border-radius: 50%;
-    background: var(--green);
+    background: var(--deep-rose);
     color: white;
     font-size: 10px;
     display: grid;
     place-items: center;
-    padding: 2px;
 }
 
 .menu-toggle {
     display: none;
 }
 
-/* HERO */
+/* ======================================
+   BUTTONS
+====================================== */
 
-.hero {
-    min-height: 610px;
-    display: grid;
-    grid-template-columns: 1.05fr .95fr;
-    align-items: center;
-    background: #edf0e6;
-    overflow: hidden;
-}
-
-.hero-content {
-    padding: 75px max(5vw, calc((100vw - 1180px)/2));
-    padding-right: 35px;
-}
-
-.eyebrow {
-    color: var(--green);
-    font-weight: 700;
-    font-size: 12px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    color: var(--dark-green);
-    font-size: clamp(42px, 5.5vw, 69px);
-    line-height: 1.12;
-    margin: 22px 0;
-}
-
-.hero h1 em {
-    color: #84977a;
-    font-weight: 500;
-}
-
-.hero-content p {
-    color: #687264;
-    line-height: 1.9;
-    max-width: 490px;
-    margin-bottom: 30px;
-}
-
-.primary-btn {
+.btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
-    padding: 15px 25px;
-    background: var(--green);
+    padding: 14px 24px;
+    border: 1px solid var(--rose);
+    background: var(--rose);
     color: white;
-    border: 1px solid var(--green);
-    border-radius: 5px;
-    font-size: 13px;
+    border-radius: 4px;
+    font-size: 12px;
     font-weight: 700;
+    letter-spacing: .5px;
     transition: .3s;
 }
 
-.primary-btn:hover {
-    background: var(--dark-green);
-    transform: translateY(-2px);
+.btn:hover {
+    background: var(--deep-rose);
+    border-color: var(--deep-rose);
+    transform: translateY(-3px);
 }
 
-.secondary-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 15px 25px;
-    border: 1px solid var(--green);
-    color: var(--dark-green);
-    border-radius: 5px;
-    font-size: 13px;
-    font-weight: 700;
-    margin-left: 9px;
-    transition: .3s;
+.btn-outline {
+    background: transparent;
+    color: var(--deep-rose);
 }
 
-.secondary-btn:hover {
+.btn-outline:hover {
+    color: white;
+}
+
+.btn-light {
     background: white;
+    color: var(--deep-rose);
+    border-color: white;
+}
+
+/* ======================================
+   HERO
+====================================== */
+
+.hero {
+    min-height: 630px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--blush);
+    overflow: hidden;
+}
+
+.hero-content {
+    padding: 85px max(5vw, calc((100vw - 1200px)/2));
+    padding-right: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.script-text {
+    font-family: 'Great Vibes', cursive;
+    color: var(--rose);
+    font-size: 39px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--text);
+    font-size: clamp(42px, 5.5vw, 68px);
+    line-height: 1.12;
+    margin: 13px 0 20px;
+}
+
+.hero h1 span {
+    color: var(--deep-rose);
+    font-style: italic;
+}
+
+.hero-content p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 13px;
+    max-width: 470px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 .hero-image {
-    height: 610px;
+    height: 630px;
     position: relative;
     overflow: hidden;
 }
@@ -316,109 +335,165 @@ header {
     object-fit: cover;
 }
 
-.hero-label {
+.hero-image-card {
     position: absolute;
     bottom: 35px;
-    left: 35px;
-    background: rgba(250,248,241,.94);
-    padding: 19px 24px;
-    max-width: 230px;
+    left: 30px;
+    padding: 18px 23px;
+    background: rgba(255,250,245,.94);
+    box-shadow: var(--shadow);
 }
 
-.hero-label strong {
+.hero-image-card strong {
     display: block;
     font-family: 'Playfair Display', serif;
-    color: var(--dark-green);
-    font-size: 19px;
+    font-size: 20px;
+    color: var(--deep-rose);
 }
 
-.hero-label small {
+.hero-image-card small {
     color: var(--muted);
+    font-size: 11px;
 }
 
-/* BENEFITS */
+/* ======================================
+   TRUST STRIP
+====================================== */
 
-.benefits {
+.trust-strip {
     background: white;
-    padding: 27px 0;
+    padding: 25px 0;
 }
 
-.benefit-grid {
+.trust-grid {
     display: grid;
     grid-template-columns: repeat(4,1fr);
     gap: 20px;
 }
 
-.benefit {
+.trust-item {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 13px;
 }
 
-.benefit i {
-    color: var(--green);
+.trust-item i {
+    color: var(--rose);
     font-size: 23px;
 }
 
-.benefit strong {
+.trust-item strong {
     display: block;
     font-size: 12px;
 }
 
-.benefit small {
+.trust-item small {
     color: var(--muted);
     font-size: 10px;
 }
 
-/* CATEGORIES */
+/* ======================================
+   CATEGORIES
+====================================== */
 
 .category-grid {
     display: grid;
-    grid-template-columns: repeat(6,1fr);
-    gap: 17px;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
 }
 
 .category-card {
     background: white;
-    padding: 24px 12px;
-    text-align: center;
-    border-radius: var(--radius);
     border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
     cursor: pointer;
     transition: .3s;
 }
 
 .category-card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-7px);
     box-shadow: var(--shadow);
-    border-color: #a8b89f;
 }
 
-.category-icon {
-    height: 65px;
-    width: 65px;
-    margin: 0 auto 14px;
-    background: var(--light-green);
-    color: var(--green);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-size: 25px;
+.category-image {
+    height: 210px;
+    overflow: hidden;
+    position: relative;
 }
 
-.category-card h3 {
+.category-image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.category-card:hover .category-image img {
+    transform: scale(1.08);
+}
+
+.category-info {
+    padding: 17px;
+    text-align: center;
+}
+
+.category-info h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 16px;
-    margin-bottom: 5px;
+    font-size: 19px;
+    color: var(--deep-rose);
+    margin-bottom: 6px;
 }
 
-.category-card p {
+.category-info p {
     color: var(--muted);
     font-size: 11px;
 }
 
-/* PRODUCT SECTION */
+/* ======================================
+   FEATURED BANNER
+====================================== */
+
+.feature-banner {
+    background: #f2dfe1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    overflow: hidden;
+}
+
+.feature-banner img {
+    height: 420px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.feature-content {
+    padding: 50px 9%;
+}
+
+.feature-content .script-text {
+    font-size: 34px;
+}
+
+.feature-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.feature-content p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 13px;
+    margin-bottom: 23px;
+}
+
+/* ======================================
+   PRODUCTS
+====================================== */
 
 .products-section {
     background: white;
@@ -428,9 +503,9 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 18px;
-    margin-bottom: 28px;
+    gap: 15px;
     flex-wrap: wrap;
+    margin-bottom: 30px;
 }
 
 .filter-buttons {
@@ -440,44 +515,48 @@ header {
 }
 
 .filter-btn {
-    padding: 10px 16px;
+    padding: 10px 15px;
     border: 1px solid var(--border);
-    border-radius: 30px;
+    border-radius: 25px;
     background: white;
     color: var(--muted);
     font-size: 11px;
     font-weight: 700;
-    transition: .25s;
+    transition: .3s;
 }
 
 .filter-btn.active,
 .filter-btn:hover {
-    background: var(--green);
-    border-color: var(--green);
+    background: var(--deep-rose);
     color: white;
+    border-color: var(--deep-rose);
 }
 
 .product-tools {
     display: flex;
-    gap: 10px;
+    gap: 8px;
 }
 
 .search-box {
     display: flex;
     align-items: center;
-    gap: 9px;
+    gap: 8px;
+    padding: 10px 13px;
     border: 1px solid var(--border);
     border-radius: 5px;
-    padding: 10px 13px;
     background: var(--cream);
 }
 
+.search-box i {
+    color: var(--rose);
+}
+
 .search-box input {
-    width: 155px;
+    width: 145px;
     border: none;
     outline: none;
     background: transparent;
-    font-size: 12px;
+    font-size: 11px;
 }
 
 .sort-select {
@@ -485,23 +564,22 @@ header {
     border-radius: 5px;
     padding: 10px;
     background: var(--cream);
-    font-size: 12px;
+    font-size: 11px;
     outline: none;
 }
 
 .product-grid {
     display: grid;
     grid-template-columns: repeat(4,1fr);
-    gap: 25px;
+    gap: 24px;
 }
 
 .product-card {
+    background: white;
     border: 1px solid var(--border);
     border-radius: 12px;
     overflow: hidden;
-    background: white;
     transition: .3s;
-    position: relative;
 }
 
 .product-card:hover {
@@ -510,18 +588,17 @@ header {
 }
 
 .product-image {
-    height: 245px;
-    background: #f2f1e9;
-    position: relative;
+    height: 265px;
+    background: #f8eeee;
     overflow: hidden;
+    position: relative;
 }
 
 .product-image img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
-    padding: 12px;
-    transition: transform .4s;
+    object-fit: cover;
+    transition: .4s;
 }
 
 .product-card:hover .product-image img {
@@ -532,7 +609,7 @@ header {
     position: absolute;
     top: 13px;
     left: 13px;
-    background: var(--green);
+    background: var(--deep-rose);
     color: white;
     padding: 6px 9px;
     border-radius: 3px;
@@ -541,21 +618,21 @@ header {
     text-transform: uppercase;
 }
 
-.wishlist-btn {
+.wishlist {
     position: absolute;
     top: 12px;
     right: 12px;
-    height: 33px;
-    width: 33px;
+    width: 34px;
+    height: 34px;
+    background: white;
     border: none;
     border-radius: 50%;
-    background: white;
-    color: #777;
+    color: #8b7a7d;
     font-size: 15px;
 }
 
-.wishlist-btn.active {
-    color: #d45c65;
+.wishlist.active {
+    color: #d65b71;
 }
 
 .product-info {
@@ -563,7 +640,7 @@ header {
 }
 
 .product-category {
-    color: var(--green);
+    color: var(--rose);
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -574,198 +651,335 @@ header {
     font-family: 'Playfair Display', serif;
     font-size: 17px;
     margin: 8px 0;
-    min-height: 43px;
+    min-height: 42px;
 }
 
 .product-description {
     color: var(--muted);
     font-size: 11px;
-    line-height: 1.6;
-    min-height: 35px;
+    line-height: 1.7;
+    min-height: 36px;
 }
 
 .product-bottom {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     gap: 10px;
-    margin-top: 16px;
+    margin-top: 15px;
 }
 
 .product-price {
-    color: var(--dark-green);
-    font-size: 17px;
+    color: var(--deep-rose);
     font-weight: 700;
+    font-size: 16px;
 }
 
 .add-cart {
-    background: var(--green);
-    color: white;
+    padding: 10px 13px;
     border: none;
-    border-radius: 5px;
-    padding: 10px 12px;
-    font-size: 11px;
+    background: var(--rose);
+    color: white;
+    border-radius: 4px;
+    font-size: 10px;
     font-weight: 700;
+    transition: .2s;
 }
 
 .add-cart:hover {
-    background: var(--dark-green);
+    background: var(--deep-rose);
 }
 
 .no-products {
     display: none;
     text-align: center;
-    padding: 50px;
+    padding: 55px;
     color: var(--muted);
 }
 
-/* PROMO */
+/* ======================================
+   CUSTOM BOUQUET SECTION
+====================================== */
 
-.promo {
-    background: var(--dark-green);
-    color: white;
-    padding: 65px 0;
-    text-align: center;
+.custom-section {
+    background: var(--blush);
 }
 
-.promo span {
-    color: #d9c49e;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    font-size: 11px;
-    font-weight: bold;
-}
-
-.promo h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(30px,4vw,45px);
-    margin: 15px 0;
-}
-
-.promo p {
-    color: #d6dfd1;
-    max-width: 600px;
-    margin: 0 auto 25px;
-    line-height: 1.8;
-    font-size: 13px;
-}
-
-.promo .primary-btn {
-    background: white;
-    color: var(--dark-green);
-    border-color: white;
-}
-
-/* ABOUT */
-
-.about-grid {
+.custom-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 65px;
+    gap: 50px;
     align-items: center;
 }
 
-.about-image {
-    height: 430px;
-    border-radius: 12px;
+.custom-image {
+    height: 480px;
     overflow: hidden;
+    border-radius: 15px;
 }
 
-.about-image img {
+.custom-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-.about-content h2 {
-    font-family: 'Playfair Display', serif;
-    color: var(--dark-green);
-    font-size: 40px;
-    line-height: 1.2;
-    margin: 15px 0;
+.custom-content .script-text {
+    font-size: 37px;
 }
 
-.about-content p {
+.custom-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 10px 0 17px;
+}
+
+.custom-content p {
     color: var(--muted);
     font-size: 13px;
     line-height: 1.9;
-    margin-bottom: 17px;
+    margin-bottom: 20px;
 }
 
-.about-points {
+.custom-list {
+    list-style: none;
+    margin: 20px 0 25px;
+}
+
+.custom-list li {
+    margin: 13px 0;
+    font-size: 12px;
+}
+
+.custom-list i {
+    color: var(--green);
+    margin-right: 9px;
+}
+
+/* ======================================
+   CUSTOM ORDER FORM
+====================================== */
+
+.custom-form-section {
+    background: white;
+}
+
+.custom-form-box {
+    max-width: 850px;
+    margin: auto;
+    background: var(--blush);
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid var(--border);
+}
+
+.custom-form-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: var(--deep-rose);
+    margin-bottom: 10px;
+}
+
+.custom-form-box > p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.form-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 15px;
-    margin: 25px 0;
 }
 
-.about-point {
+.form-group {
     display: flex;
-    gap: 9px;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group.full {
+    grid-column: 1/-1;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ead4d6;
+    border-radius: 5px;
+    background: white;
+    outline: none;
+    font-size: 12px;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* ======================================
+   BIRTHDAY COMBO
+====================================== */
+
+.birthday-section {
+    background: #f8e7e7;
+}
+
+.birthday-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
+    gap: 45px;
+}
+
+.birthday-grid img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.birthday-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 13px 0;
+}
+
+.birthday-content p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.birthday-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.birthday-points div {
     font-size: 12px;
     font-weight: 600;
 }
 
-.about-point i {
-    color: var(--green);
+.birthday-points i {
+    color: var(--deep-rose);
+    margin-right: 7px;
 }
 
-/* HAIR QUIZ */
+/* ======================================
+   SERVICES
+====================================== */
 
-.quiz-section {
-    background: var(--light-green);
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
 }
 
-.quiz-box {
-    max-width: 750px;
-    margin: auto;
+.service-card {
     background: white;
-    padding: 35px;
-    border-radius: 15px;
+    border: 1px solid var(--border);
+    padding: 30px 24px;
+    border-radius: 12px;
+    text-align: center;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
     box-shadow: var(--shadow);
 }
 
-.quiz-box h3 {
+.service-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--light-rose);
+    color: var(--deep-rose);
+    font-size: 24px;
+    margin: 0 auto 17px;
+}
+
+.service-card h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    color: var(--dark-green);
+    font-size: 19px;
     margin-bottom: 10px;
 }
 
-.quiz-box p {
+.service-card p {
     color: var(--muted);
-    font-size: 13px;
-    margin-bottom: 20px;
-}
-
-.quiz-box label {
-    display: block;
     font-size: 12px;
-    font-weight: 700;
-    margin: 17px 0 8px;
-}
-
-.quiz-box select {
-    width: 100%;
-    padding: 13px;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    background: var(--cream);
-    outline: none;
-}
-
-.quiz-result {
-    display: none;
-    margin-top: 22px;
-    padding: 18px;
-    border-radius: 8px;
-    background: var(--light-green);
     line-height: 1.8;
-    font-size: 13px;
 }
 
-/* TESTIMONIALS */
+/* ======================================
+   GALLERY
+====================================== */
+
+.gallery-section {
+    background: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 230px;
+    gap: 13px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.gallery-item:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 25px 15px 15px;
+    background: linear-gradient(transparent,rgba(0,0,0,.55));
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+/* ======================================
+   TESTIMONIALS
+====================================== */
 
 .testimonial-grid {
     display: grid;
@@ -774,40 +988,40 @@ header {
 }
 
 .testimonial {
-    padding: 25px;
     background: white;
     border: 1px solid var(--border);
+    padding: 25px;
     border-radius: 12px;
 }
 
 .stars {
-    color: #d5a34f;
+    color: var(--gold);
     letter-spacing: 3px;
     margin-bottom: 15px;
 }
 
 .testimonial p {
     color: var(--muted);
-    font-size: 13px;
-    line-height: 1.8;
+    font-size: 12px;
+    line-height: 1.9;
     margin-bottom: 20px;
 }
 
 .customer {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 11px;
 }
 
 .customer-avatar {
-    width: 39px;
-    height: 39px;
+    height: 40px;
+    width: 40px;
     border-radius: 50%;
-    background: var(--light-green);
-    color: var(--green);
+    background: var(--light-rose);
+    color: var(--deep-rose);
     display: grid;
     place-items: center;
-    font-weight: bold;
+    font-weight: 700;
 }
 
 .customer strong {
@@ -820,30 +1034,76 @@ header {
     font-size: 10px;
 }
 
-/* NEWSLETTER */
+/* ======================================
+   FAQ
+====================================== */
+
+.faq-section {
+    background: var(--blush);
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-item {
+    background: white;
+    border: 1px solid var(--border);
+    margin-bottom: 12px;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.faq-question {
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.faq-question i {
+    color: var(--rose);
+    transition: .3s;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 18px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ======================================
+   NEWSLETTER
+====================================== */
 
 .newsletter {
-    background: #e9eee3;
-    padding: 65px 0;
+    background: #f0dadd;
     text-align: center;
+    padding: 65px 0;
 }
 
 .newsletter h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 34px;
-    color: var(--dark-green);
-    margin-bottom: 12px;
+    font-size: 35px;
+    margin-bottom: 10px;
 }
 
 .newsletter p {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
     margin-bottom: 22px;
 }
 
 .newsletter-form {
     display: flex;
-    max-width: 470px;
+    max-width: 480px;
     margin: auto;
     gap: 8px;
 }
@@ -851,48 +1111,50 @@ header {
 .newsletter-form input {
     flex: 1;
     min-width: 0;
-    padding: 14px;
     border: 1px solid var(--border);
     background: white;
+    padding: 14px;
     border-radius: 5px;
     outline: none;
 }
 
 .newsletter-form button {
-    padding: 14px 20px;
-    background: var(--green);
-    color: white;
     border: none;
+    background: var(--deep-rose);
+    color: white;
+    padding: 14px 20px;
     border-radius: 5px;
-    font-size: 12px;
-    font-weight: bold;
+    font-size: 11px;
+    font-weight: 700;
 }
 
-/* CONTACT */
+/* ======================================
+   CONTACT
+====================================== */
 
 .contact-grid {
     display: grid;
     grid-template-columns: .8fr 1.2fr;
-    gap: 45px;
+    gap: 40px;
 }
 
 .contact-details {
-    background: var(--dark-green);
+    background: var(--deep-rose);
     color: white;
-    padding: 32px;
+    padding: 33px;
     border-radius: 12px;
 }
 
 .contact-details h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 27px;
-    margin-bottom: 15px;
+    font-size: 28px;
+    margin-bottom: 13px;
 }
 
-.contact-details p {
-    color: #d3ddce;
+.contact-details > p {
+    color: #f5dfe2;
     font-size: 12px;
-    line-height: 1.8;
+    line-height: 1.9;
     margin-bottom: 25px;
 }
 
@@ -900,14 +1162,14 @@ header {
     display: flex;
     align-items: center;
     gap: 14px;
-    margin: 20px 0;
-    font-size: 13px;
+    margin: 21px 0;
+    font-size: 12px;
 }
 
 .contact-line i {
-    color: #d9c49e;
     font-size: 19px;
     width: 22px;
+    color: #ffdfc1;
 }
 
 .contact-form {
@@ -923,6 +1185,7 @@ header {
     border-radius: 5px;
     background: white;
     outline: none;
+    font-size: 12px;
 }
 
 .contact-form textarea {
@@ -930,10 +1193,12 @@ header {
     resize: vertical;
 }
 
-/* FOOTER */
+/* ======================================
+   FOOTER
+====================================== */
 
 footer {
-    background: #263a26;
+    background: #473337;
     color: white;
     padding: 60px 0 20px;
 }
@@ -947,28 +1212,30 @@ footer {
 
 .footer-brand h2 {
     font-family: 'Playfair Display', serif;
+    color: #f5cbd0;
     font-size: 28px;
     margin-bottom: 13px;
 }
 
 .footer-brand p {
-    color: #bdc8b8;
-    font-size: 12px;
-    line-height: 1.8;
+    color: #ddc6c8;
+    font-size: 11px;
+    line-height: 1.9;
     max-width: 270px;
 }
 
 .footer-column h4 {
     font-family: 'Playfair Display', serif;
     margin-bottom: 18px;
+    color: #f5cbd0;
 }
 
 .footer-column a {
     display: block;
-    color: #bdc8b8;
-    font-size: 12px;
+    color: #ddc6c8;
+    font-size: 11px;
     margin: 12px 0;
-    transition: .2s;
+    transition: .3s;
 }
 
 .footer-column a:hover {
@@ -986,26 +1253,28 @@ footer {
     height: 35px;
     display: grid;
     place-items: center;
-    border: 1px solid #64775e;
+    border: 1px solid #987a7f;
     border-radius: 50%;
 }
 
 .footer-bottom {
-    border-top: 1px solid #52664e;
+    border-top: 1px solid #755b60;
     padding-top: 20px;
     display: flex;
     justify-content: space-between;
     gap: 15px;
-    color: #bdc8b8;
-    font-size: 11px;
+    color: #ddc6c8;
+    font-size: 10px;
 }
 
-/* CART DRAWER */
+/* ======================================
+   SHOPPING CART
+====================================== */
 
 .cart-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(0,0,0,.42);
+    background: rgba(30,20,20,.45);
     z-index: 2000;
     display: none;
 }
@@ -1013,9 +1282,9 @@ footer {
 .cart-drawer {
     position: fixed;
     top: 0;
-    right: -440px;
-    height: 100%;
+    right: -450px;
     width: min(420px,100%);
+    height: 100%;
     background: white;
     z-index: 2001;
     padding: 25px;
@@ -1030,21 +1299,22 @@ footer {
 
 .cart-header {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding-bottom: 20px;
+    justify-content: space-between;
     border-bottom: 1px solid var(--border);
+    padding-bottom: 17px;
 }
 
 .cart-header h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 24px;
+    font-size: 23px;
 }
 
 .close-cart {
     border: none;
     background: transparent;
     font-size: 23px;
+    color: var(--deep-rose);
 }
 
 .cart-items {
@@ -1056,12 +1326,12 @@ footer {
 .empty-cart {
     text-align: center;
     color: var(--muted);
-    padding: 60px 15px;
+    padding: 60px 10px;
 }
 
 .empty-cart i {
     font-size: 40px;
-    color: #b7c5af;
+    color: var(--rose);
     margin-bottom: 15px;
 }
 
@@ -1077,19 +1347,18 @@ footer {
 .cart-item img {
     height: 65px;
     width: 65px;
-    object-fit: contain;
-    background: var(--cream);
+    object-fit: cover;
     border-radius: 6px;
 }
 
 .cart-item h4 {
-    font-size: 12px;
+    font-size: 11px;
     margin-bottom: 6px;
 }
 
 .cart-item small {
-    color: var(--green);
-    font-weight: bold;
+    color: var(--deep-rose);
+    font-weight: 700;
 }
 
 .quantity-controls {
@@ -1100,49 +1369,83 @@ footer {
 }
 
 .quantity-controls button {
-    height: 22px;
-    width: 22px;
-    border: 1px solid var(--border);
+    width: 23px;
+    height: 23px;
     background: white;
+    border: 1px solid var(--border);
     border-radius: 3px;
 }
 
 .remove-item {
-    border: none;
     background: transparent;
-    color: #bd6262;
+    border: none;
+    color: #c16a76;
 }
 
 .cart-footer {
     border-top: 1px solid var(--border);
-    padding-top: 20px;
+    padding-top: 18px;
 }
 
 .cart-total {
     display: flex;
     justify-content: space-between;
-    font-weight: bold;
-    margin-bottom: 18px;
+    font-weight: 700;
+    margin-bottom: 17px;
 }
 
 .checkout-btn {
     width: 100%;
     padding: 15px;
-    background: #238b53;
+    background: #218b55;
     color: white;
     border: none;
     border-radius: 5px;
-    font-weight: bold;
+    font-weight: 700;
 }
 
 .payment-note {
+    text-align: center;
     color: var(--muted);
     font-size: 10px;
-    text-align: center;
     margin-top: 10px;
 }
 
-/* TOAST */
+/* ======================================
+   LIGHTBOX
+====================================== */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(25,15,15,.92);
+    z-index: 2500;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox img {
+    max-height: 85vh;
+    max-width: 90vw;
+    object-fit: contain;
+    border-radius: 7px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 30px;
+}
+
+/* ======================================
+   TOAST AND WHATSAPP
+====================================== */
 
 .toast {
     position: fixed;
@@ -1150,13 +1453,14 @@ footer {
     left: 50%;
     transform: translate(-50%,100px);
     opacity: 0;
-    background: var(--dark-green);
+    z-index: 3000;
+    background: #473337;
     color: white;
     padding: 13px 22px;
     border-radius: 30px;
-    z-index: 3000;
-    font-size: 12px;
+    font-size: 11px;
     transition: .3s;
+    white-space: nowrap;
 }
 
 .toast.show {
@@ -1164,29 +1468,30 @@ footer {
     opacity: 1;
 }
 
-/* WHATSAPP */
-
 .whatsapp-float {
     position: fixed;
     bottom: 23px;
     right: 23px;
     z-index: 900;
-    height: 55px;
     width: 55px;
+    height: 55px;
+    border-radius: 50%;
     background: #25d366;
     color: white;
-    border-radius: 50%;
     display: grid;
     place-items: center;
     font-size: 27px;
-    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+    box-shadow: 0 5px 20px rgba(0,0,0,.18);
 }
 
-/* RESPONSIVE */
+/* ======================================
+   RESPONSIVE DESIGN
+====================================== */
 
-@media(max-width:1000px) {
+@media(max-width:1050px) {
+
     .nav-links {
-        gap: 14px;
+        gap: 15px;
     }
 
     .product-grid {
@@ -1194,23 +1499,17 @@ footer {
     }
 
     .category-grid {
-        grid-template-columns: repeat(3,1fr);
-    }
-
-    .hero {
-        min-height: 530px;
-    }
-
-    .hero-image {
-        height: 530px;
+        grid-template-columns: repeat(2,1fr);
     }
 
     .footer-grid {
         grid-template-columns: repeat(2,1fr);
     }
+
 }
 
 @media(max-width:760px) {
+
     .menu-toggle {
         display: block;
     }
@@ -1218,15 +1517,15 @@ footer {
     .nav-links {
         display: none;
         position: absolute;
-        top: 82px;
+        top: 85px;
         left: 0;
         right: 0;
         background: var(--cream);
-        padding: 20px 5%;
+        padding: 22px 5%;
         border-bottom: 1px solid var(--border);
         flex-direction: column;
         align-items: flex-start;
-        gap: 19px;
+        gap: 18px;
     }
 
     .nav-links.show {
@@ -1242,10 +1541,10 @@ footer {
     }
 
     .hero-image {
-        height: 370px;
+        height: 390px;
     }
 
-    .benefit-grid {
+    .trust-grid {
         grid-template-columns: repeat(2,1fr);
         row-gap: 22px;
     }
@@ -1256,7 +1555,7 @@ footer {
     }
 
     .product-image {
-        height: 190px;
+        height: 200px;
     }
 
     .product-info {
@@ -1267,31 +1566,52 @@ footer {
         font-size: 15px;
     }
 
-    .product-description {
-        font-size: 10px;
-    }
-
     .product-price {
         font-size: 14px;
     }
 
     .add-cart {
         padding: 9px;
-        font-size: 10px;
+        font-size: 9px;
     }
 
-    .about-grid,
+    .feature-banner,
+    .custom-grid,
+    .birthday-grid,
     .contact-grid {
         grid-template-columns: 1fr;
-        gap: 30px;
+        gap: 25px;
     }
 
-    .about-image {
+    .feature-banner img {
+        height: 320px;
+    }
+
+    .feature-content {
+        padding: 35px 7%;
+    }
+
+    .custom-image,
+    .birthday-grid img {
         height: 330px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
     }
 
     .testimonial-grid {
         grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2,1fr);
+        grid-auto-rows: 180px;
+    }
+
+    .gallery-item:first-child {
+        grid-column: span 2;
+        grid-row: span 1;
     }
 
     .product-toolbar {
@@ -1314,27 +1634,33 @@ footer {
         width: 100%;
     }
 
-    .footer-grid {
-        grid-template-columns: 1fr 1fr;
-    }
 }
 
-@media(max-width:420px) {
-    .logo-text strong {
-        font-size: 19px;
+@media(max-width:480px) {
+
+    .logo-name {
+        font-size: 20px;
     }
 
     .logo-symbol {
-        width: 40px;
         height: 40px;
+        width: 40px;
     }
 
     .category-grid {
-        grid-template-columns: repeat(2,1fr);
+        gap: 12px;
     }
 
-    .product-grid {
-        gap: 10px;
+    .category-image {
+        height: 150px;
+    }
+
+    .category-info {
+        padding: 13px 8px;
+    }
+
+    .category-info h3 {
+        font-size: 15px;
     }
 
     .product-image {
@@ -1342,12 +1668,28 @@ footer {
     }
 
     .product-bottom {
-        align-items: flex-start;
         flex-direction: column;
+        align-items: flex-start;
     }
 
     .add-cart {
         width: 100%;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .custom-form-box {
+        padding: 22px;
     }
 
     .newsletter-form {
@@ -1365,212 +1707,454 @@ footer {
     .section {
         padding: 60px 0;
     }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .feature-content h2,
+    .custom-content h2,
+    .birthday-content h2 {
+        font-size: 34px;
+    }
+
+}
+
+/* ======================================
+   EXTRA VISUAL DETAILS
+====================================== */
+
+::selection {
+    background: #e9bfc5;
+    color: #473337;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--rose);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--deep-rose);
+    outline-offset: 3px;
+}
+
+img {
+    color: var(--muted);
+}
+
+.fade-in {
+    animation: fadeIn .7s ease both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<div class="announcement">
-    <i class="fa-solid fa-leaf"></i>
-    YOUR HAIR DESERVES THE BEST — DISCOVER YOUR HAIRCARE ROUTINE
-    <i class="fa-solid fa-leaf"></i>
+<!-- TOP ANNOUNCEMENT -->
+
+<div class="topbar">
+    <i class="fa-solid fa-heart"></i>
+    SEND LOVE, SEND FLOWERS — BEAUTIFUL BLOOMS FOR EVERY SPECIAL MOMENT
+    <i class="fa-solid fa-heart"></i>
 </div>
+
+<!-- HEADER -->
 
 <header>
     <div class="container navbar">
 
         <a href="#home" class="logo">
-            <div class="logo-symbol">ABR</div>
-            <div class="logo-text">
-                <strong>ABR Haircare</strong>
-                <small>Your Hair, Our Care</small>
+            <div class="logo-symbol">
+                <i class="fa-solid fa-spa"></i>
+            </div>
+
+            <div>
+                <div class="logo-name">ABR Flowers</div>
+                <span class="logo-tagline">Bloom With Love</span>
             </div>
         </a>
 
         <nav class="nav-links" id="navLinks">
             <a href="#home">Home</a>
             <a href="#categories">Categories</a>
-            <a href="#products">Products</a>
-            <a href="#about">About Us</a>
-            <a href="#hairquiz">Hair Quiz</a>
+            <a href="#products">Shop</a>
+            <a href="#custom">Customization</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
             <a href="#contact">Contact</a>
         </nav>
 
         <div class="nav-actions">
-            <button class="icon-btn" id="openCart" aria-label="Open cart">
+
+            <button class="nav-icon" id="openCart" aria-label="Open shopping cart">
                 <i class="fa-solid fa-bag-shopping"></i>
                 <span class="cart-count" id="cartCount">0</span>
             </button>
 
-            <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <button class="nav-icon menu-toggle" id="menuToggle" aria-label="Toggle menu">
                 <i class="fa-solid fa-bars"></i>
             </button>
+
         </div>
+
     </div>
 </header>
 
 <!-- HERO -->
 
 <section class="hero" id="home">
-    <div class="hero-content">
-        <span class="eyebrow">Welcome to ABR Haircare</span>
 
-        <h1>Love Your Hair.<br><em>Care For It.</em></h1>
+    <div class="hero-content">
+
+        <span class="script-text">Flowers for every feeling</span>
+
+        <h1>
+            Say It With<br>
+            <span>Beautiful Flowers.</span>
+        </h1>
 
         <p>
-            Discover haircare essentials made for every hair type and
-            every hair concern. From nourishing shampoos to repairing
-            serums, find everything your hair needs in one place.
+            Every flower tells a story. Make birthdays brighter,
+            celebrations sweeter and ordinary days unforgettable
+            with beautiful bouquets from ABR Flowers.
         </p>
 
-        <a href="#products" class="primary-btn">
-            SHOP COLLECTION <i class="fa-solid fa-arrow-right"></i>
-        </a>
+        <div class="hero-buttons">
 
-        <a href="#about" class="secondary-btn">OUR STORY</a>
+            <a href="#products" class="btn">
+                EXPLORE FLOWERS
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#custom" class="btn btn-outline">
+                CUSTOMISE YOUR BOUQUET
+            </a>
+
+        </div>
+
     </div>
 
     <div class="hero-image">
-        <!-- Real haircare product photography -->
-        <img
-            src="https://images.pexels.com/photos/13573920/pexels-photo-13573920.jpeg?auto=compress&cs=tinysrgb&w=1200"
-            alt="Real shampoo and conditioner product photography"
-            onerror="this.src='https://miin-cosmetics.de/10056-large_default/real-argan-repairing-shampoo.jpg'">
 
-        <div class="hero-label">
-            <strong>Healthy Hair Starts Here</strong>
-            <small>Find your perfect haircare routine.</small>
+        <img
+            src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1200&q=85"
+            alt="Beautiful fresh flower bouquet">
+
+        <div class="hero-image-card">
+            <strong>Made With Love ♡</strong>
+            <small>Flowers that speak from the heart.</small>
         </div>
+
     </div>
+
 </section>
 
-<!-- BENEFITS -->
+<!-- TRUST STRIP -->
 
-<section class="benefits">
-    <div class="container benefit-grid">
+<section class="trust-strip">
 
-        <div class="benefit">
-            <i class="fa-solid fa-truck-fast"></i>
+    <div class="container trust-grid">
+
+        <div class="trust-item">
+            <i class="fa-solid fa-seedling"></i>
             <div>
-                <strong>Convenient Ordering</strong>
-                <small>Order from anywhere</small>
+                <strong>Beautiful Blooms</strong>
+                <small>Lovely floral arrangements</small>
             </div>
         </div>
 
-        <div class="benefit">
-            <i class="fa-solid fa-leaf"></i>
+        <div class="trust-item">
+            <i class="fa-solid fa-gift"></i>
             <div>
-                <strong>Haircare Essentials</strong>
-                <small>For different hair needs</small>
+                <strong>Special Gifts</strong>
+                <small>For every occasion</small>
             </div>
         </div>
 
-        <div class="benefit">
+        <div class="trust-item">
+            <i class="fa-solid fa-palette"></i>
+            <div>
+                <strong>Custom Designs</strong>
+                <small>Your ideas, our creations</small>
+            </div>
+        </div>
+
+        <div class="trust-item">
             <i class="fa-solid fa-heart"></i>
             <div>
-                <strong>Made With Care</strong>
-                <small>Choose your routine</small>
-            </div>
-        </div>
-
-        <div class="benefit">
-            <i class="fa-solid fa-headset"></i>
-            <div>
-                <strong>Customer Support</strong>
-                <small>We're here to help</small>
+                <strong>Made With Love</strong>
+                <small>Every detail matters</small>
             </div>
         </div>
 
     </div>
+
 </section>
 
 <!-- CATEGORIES -->
 
 <section class="section" id="categories">
+
     <div class="container">
 
         <div class="section-heading">
-            <span>Explore Our Collection</span>
-            <h2>Shop By Category</h2>
+
+            <span class="small-title">Find Your Perfect Bloom</span>
+
+            <h2>Shop Our Collections</h2>
+
             <p>
-                Everything you need for a complete haircare routine,
-                carefully organised in one collection.
+                From a single rose to grand floral arrangements,
+                discover something beautiful for every person
+                and every occasion.
             </p>
+
         </div>
 
         <div class="category-grid">
 
-            <div class="category-card" data-category="shampoo">
-                <div class="category-icon"><i class="fa-solid fa-pump-soap"></i></div>
-                <h3>Shampoo</h3>
-                <p>Cleanse & refresh</p>
+            <div class="category-card" data-category="single">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=700&q=80"
+                        alt="Single rose flower">
+                </div>
+
+                <div class="category-info">
+                    <h3>Single Flowers</h3>
+                    <p>Simple gestures, beautiful feelings.</p>
+                </div>
+
             </div>
 
-            <div class="category-card" data-category="conditioner">
-                <div class="category-icon"><i class="fa-solid fa-bottle-water"></i></div>
-                <h3>Conditioner</h3>
-                <p>Smooth & soften</p>
+            <div class="category-card" data-category="small">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=700&q=80"
+                        alt="Small flower bouquet">
+                </div>
+
+                <div class="category-info">
+                    <h3>Small Bouquets</h3>
+                    <p>Little bundles of happiness.</p>
+                </div>
+
             </div>
 
-            <div class="category-card" data-category="serum">
-                <div class="category-icon"><i class="fa-solid fa-droplet"></i></div>
-                <h3>Hair Serum</h3>
-                <p>Shine & protect</p>
+            <div class="category-card" data-category="big">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80"
+                        alt="Large flower bouquet">
+                </div>
+
+                <div class="category-info">
+                    <h3>Big Bouquets</h3>
+                    <p>Make a grand impression.</p>
+                </div>
+
             </div>
 
-            <div class="category-card" data-category="mask">
-                <div class="category-icon"><i class="fa-solid fa-jar"></i></div>
-                <h3>Hair Masks</h3>
-                <p>Deep nourishment</p>
+            <div class="category-card" data-category="mixed">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80"
+                        alt="Mixed flower bouquet">
+                </div>
+
+                <div class="category-info">
+                    <h3>Mixed Bouquets</h3>
+                    <p>Colours, textures and joy.</p>
+                </div>
+
             </div>
 
-            <div class="category-card" data-category="oil">
-                <div class="category-icon"><i class="fa-solid fa-oil-can"></i></div>
-                <h3>Hair Oils</h3>
-                <p>Oil & nourish</p>
+            <div class="category-card" data-category="artificial">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=80"
+                        alt="Decorative artificial flower arrangement">
+                </div>
+
+                <div class="category-info">
+                    <h3>Artificial Flowers</h3>
+                    <p>Beauty that lasts longer.</p>
+                </div>
+
             </div>
 
-            <div class="category-card" data-category="accessory">
-                <div class="category-icon"><i class="fa-solid fa-scissors"></i></div>
-                <h3>Accessories</h3>
-                <p>Style your hair</p>
+            <div class="category-card" data-category="trendy">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=80"
+                        alt="Trendy floral bouquet">
+                </div>
+
+                <div class="category-info">
+                    <h3>Trendy Bouquets</h3>
+                    <p>Modern and aesthetic styles.</p>
+                </div>
+
+            </div>
+
+            <div class="category-card" data-category="birthday">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=700&q=80"
+                        alt="Birthday cake celebration">
+                </div>
+
+                <div class="category-info">
+                    <h3>Birthday Combos</h3>
+                    <p>Flowers, cake and surprises.</p>
+                </div>
+
+            </div>
+
+            <div class="category-card" data-category="gift">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=80"
+                        alt="Beautiful flower gift arrangement">
+                </div>
+
+                <div class="category-info">
+                    <h3>Flower Gifts</h3>
+                    <p>Thoughtful gifts for loved ones.</p>
+                </div>
+
             </div>
 
         </div>
+
     </div>
+
+</section>
+
+<!-- FEATURE BANNER -->
+
+<section class="feature-banner">
+
+    <img
+        src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=1100&q=85"
+        alt="Elegant flower bouquet">
+
+    <div class="feature-content">
+
+        <span class="script-text">A little something special</span>
+
+        <h2>Flowers Make Every Moment Magical.</h2>
+
+        <p>
+            Surprise someone special with a bouquet that expresses
+            everything words sometimes cannot. Choose your favourite
+            flowers, colours and wrapping style.
+        </p>
+
+        <a href="#products" class="btn">
+            SHOP BOUQUETS
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
 </section>
 
 <!-- PRODUCTS -->
 
 <section class="section products-section" id="products">
+
     <div class="container">
 
         <div class="section-heading">
-            <span>The ABR Collection</span>
-            <h2>Our Haircare Products</h2>
+
+            <span class="small-title">The ABR Flower Collection</span>
+
+            <h2>Our Beautiful Products</h2>
+
             <p>
-                Explore products for dry hair, damaged hair, frizz,
-                hair fall concerns, scalp care and everyday styling.
+                Choose from romantic roses, colourful mixed bouquets,
+                trendy floral gifts, artificial flowers and birthday combos.
             </p>
+
         </div>
 
         <div class="product-toolbar">
 
             <div class="filter-buttons">
-                <button class="filter-btn active" data-filter="all">All Products</button>
-                <button class="filter-btn" data-filter="shampoo">Shampoo</button>
-                <button class="filter-btn" data-filter="conditioner">Conditioner</button>
-                <button class="filter-btn" data-filter="serum">Serum</button>
-                <button class="filter-btn" data-filter="mask">Masks</button>
-                <button class="filter-btn" data-filter="oil">Oils</button>
-                <button class="filter-btn" data-filter="accessory">Accessories</button>
+
+                <button class="filter-btn active" data-filter="all">
+                    All Products
+                </button>
+
+                <button class="filter-btn" data-filter="single">
+                    Single Flowers
+                </button>
+
+                <button class="filter-btn" data-filter="small">
+                    Small Bouquets
+                </button>
+
+                <button class="filter-btn" data-filter="big">
+                    Big Bouquets
+                </button>
+
+                <button class="filter-btn" data-filter="mixed">
+                    Mixed
+                </button>
+
+                <button class="filter-btn" data-filter="artificial">
+                    Artificial
+                </button>
+
+                <button class="filter-btn" data-filter="trendy">
+                    Trendy
+                </button>
+
+                <button class="filter-btn" data-filter="birthday">
+                    Birthday Combos
+                </button>
+
             </div>
 
             <div class="product-tools">
+
                 <div class="search-box">
                     <i class="fa-solid fa-magnifying-glass"></i>
-                    <input type="text" id="productSearch" placeholder="Search products...">
+                    <input type="text" id="productSearch" placeholder="Search flowers...">
                 </div>
 
                 <select class="sort-select" id="sortProducts">
@@ -1579,6 +2163,7 @@ footer {
                     <option value="high">Price: High to Low</option>
                     <option value="name">Name: A to Z</option>
                 </select>
+
             </div>
 
         </div>
@@ -1586,247 +2171,682 @@ footer {
         <div class="product-grid" id="productGrid"></div>
 
         <div class="no-products" id="noProducts">
-            <i class="fa-solid fa-magnifying-glass" style="font-size:35px;margin-bottom:15px;"></i>
-            <h3>No products found</h3>
-            <p>Try another search or category.</p>
+            <i class="fa-solid fa-flower" style="font-size:35px;margin-bottom:15px;"></i>
+            <h3>No flowers found</h3>
+            <p>Try searching for another product.</p>
         </div>
 
     </div>
+
 </section>
 
-<!-- PROMO -->
+<!-- CUSTOM BOUQUETS -->
 
-<section class="promo">
-    <div class="container">
-        <span>Your Haircare Journey</span>
-        <h2>Good Hair Days Begin With Good Care.</h2>
-        <p>
-            Give your hair the attention it deserves. Build a simple
-            routine with products selected for your hair's needs.
-        </p>
-        <a href="#products" class="primary-btn">
-            EXPLORE PRODUCTS <i class="fa-solid fa-arrow-right"></i>
-        </a>
-    </div>
-</section>
+<section class="section custom-section" id="custom">
 
-<!-- ABOUT -->
+    <div class="container custom-grid">
 
-<section class="section" id="about">
-    <div class="container about-grid">
+        <div class="custom-image">
 
-        <div class="about-image">
             <img
-                src="https://images.pexels.com/photos/3738339/pexels-photo-3738339.jpeg?auto=compress&cs=tinysrgb&w=1000"
-                alt="Haircare and beauty products"
-                onerror="this.src='https://miin-cosmetics.de/10056-large_default/real-argan-repairing-shampoo.jpg'">
+                src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1000&q=85"
+                alt="Custom floral bouquet arrangement">
+
         </div>
 
-        <div class="about-content">
-            <span class="eyebrow">About ABR Haircare</span>
+        <div class="custom-content">
 
-            <h2>Because Every Hair Type Deserves Care.</h2>
+            <span class="script-text">Designed just for you</span>
 
-            <p>
-                Welcome to ABR Haircare, your destination for everyday
-                haircare essentials. We believe that taking care of your
-                hair should feel simple, enjoyable and personal.
-            </p>
+            <h2>Your Flowers, Your Style.</h2>
 
             <p>
-                Our collection brings together shampoos, conditioners,
-                hair serums, masks, nourishing oils and styling accessories
-                for different hair types and concerns.
+                Have a special idea in mind? Let us create a bouquet
+                that matches your personality, occasion and budget.
+                Choose the flowers, colours, wrapping and finishing touches.
             </p>
 
-            <div class="about-points">
-                <div class="about-point">
-                    <i class="fa-solid fa-circle-check"></i>
-                    Haircare essentials
-                </div>
+            <ul class="custom-list">
 
-                <div class="about-point">
+                <li>
                     <i class="fa-solid fa-circle-check"></i>
-                    Different hair needs
-                </div>
+                    Choose your favourite flowers.
+                </li>
 
-                <div class="about-point">
+                <li>
                     <i class="fa-solid fa-circle-check"></i>
-                    Easy ordering
-                </div>
+                    Select your preferred colour theme.
+                </li>
 
-                <div class="about-point">
+                <li>
                     <i class="fa-solid fa-circle-check"></i>
-                    Friendly support
-                </div>
-            </div>
+                    Personalised notes and gift wrapping.
+                </li>
 
-            <a href="#products" class="primary-btn">DISCOVER OUR PRODUCTS</a>
+                <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Bouquets for every budget.
+                </li>
+
+            </ul>
+
+            <a href="#customOrder" class="btn">
+                CREATE MY BOUQUET
+                <i class="fa-solid fa-heart"></i>
+            </a>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- HAIR QUIZ -->
+<!-- CUSTOM ORDER FORM -->
 
-<section class="section quiz-section" id="hairquiz">
+<section class="section custom-form-section" id="customOrder">
+
     <div class="container">
 
         <div class="section-heading">
-            <span>Let's Find Your Routine</span>
-            <h2>Haircare Finder</h2>
+
+            <span class="small-title">Let's Create Something Beautiful</span>
+
+            <h2>Custom Bouquet Request</h2>
+
             <p>
-                Answer these quick questions to discover which product
-                categories may suit your hair concerns.
+                Share your preferences and our team can discuss
+                your personalised bouquet through WhatsApp.
             </p>
-        </div>
-
-        <div class="quiz-box">
-
-            <h3>Find Your Haircare Match</h3>
-            <p>Tell us a little about your hair.</p>
-
-            <label for="hairType">1. What is your hair type?</label>
-            <select id="hairType">
-                <option value="">Select hair type</option>
-                <option value="Straight">Straight</option>
-                <option value="Wavy">Wavy</option>
-                <option value="Curly">Curly</option>
-                <option value="Coily">Coily</option>
-            </select>
-
-            <label for="hairConcern">2. What is your main hair concern?</label>
-            <select id="hairConcern">
-                <option value="">Select your concern</option>
-                <option value="Dryness">Dryness</option>
-                <option value="Frizz">Frizz</option>
-                <option value="Hair fall">Hair fall</option>
-                <option value="Dandruff">Dandruff</option>
-                <option value="Damage">Damage</option>
-                <option value="Oily scalp">Oily scalp</option>
-                <option value="No major concern">No major concern</option>
-            </select>
-
-            <label for="hairTexture">3. How does your hair feel?</label>
-            <select id="hairTexture">
-                <option value="">Select one</option>
-                <option value="Dry">Dry</option>
-                <option value="Oily">Oily</option>
-                <option value="Normal">Normal</option>
-                <option value="Combination">Combination</option>
-            </select>
-
-            <button class="primary-btn" id="getRecommendation" style="margin-top:22px;">
-                FIND MY ROUTINE
-            </button>
-
-            <div class="quiz-result" id="quizResult"></div>
 
         </div>
+
+        <div class="custom-form-box">
+
+            <h3>Design Your Dream Bouquet ♡</h3>
+
+            <p>
+                Tell us what you have in mind. We will contact you
+                to discuss availability, design and pricing.
+            </p>
+
+            <form id="customForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="customName">Your Name</label>
+                        <input type="text" id="customName" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customPhone">Phone Number</label>
+                        <input type="tel" id="customPhone" placeholder="Your contact number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customFlower">Preferred Flowers</label>
+                        <select id="customFlower" required>
+                            <option value="">Choose flowers</option>
+                            <option>Roses</option>
+                            <option>Tulips</option>
+                            <option>Sunflowers</option>
+                            <option>Lilies</option>
+                            <option>Baby's Breath</option>
+                            <option>Mixed Flowers</option>
+                            <option>Artificial Flowers</option>
+                            <option>Other / Please Suggest</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customSize">Bouquet Size</label>
+                        <select id="customSize" required>
+                            <option value="">Select size</option>
+                            <option>Single Flower</option>
+                            <option>Small Bouquet</option>
+                            <option>Medium Bouquet</option>
+                            <option>Large Bouquet</option>
+                            <option>Extra Large Bouquet</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customColour">Colour Theme</label>
+                        <select id="customColour">
+                            <option>Pink and White</option>
+                            <option>Red and White</option>
+                            <option>Pastel Colours</option>
+                            <option>White and Green</option>
+                            <option>Yellow and Orange</option>
+                            <option>Mixed Colours</option>
+                            <option>Custom Colour Theme</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customBudget">Your Budget (NPR)</label>
+                        <select id="customBudget">
+                            <option>Under NPR 500</option>
+                            <option>NPR 500 - 1,000</option>
+                            <option>NPR 1,000 - 2,000</option>
+                            <option>NPR 2,000 - 3,000</option>
+                            <option>NPR 3,000 - 5,000</option>
+                            <option>Above NPR 5,000</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="customOccasion">Occasion</label>
+                        <select id="customOccasion">
+                            <option>Birthday</option>
+                            <option>Anniversary</option>
+                            <option>Proposal</option>
+                            <option>Graduation</option>
+                            <option>Wedding</option>
+                            <option>Congratulations</option>
+                            <option>Just Because</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="customMessage">Describe Your Idea</label>
+                        <textarea id="customMessage" placeholder="Tell us about your dream bouquet, wrapping style, message card or any special requests..."></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="btn" style="margin-top:20px;">
+                    SEND CUSTOM REQUEST
+                    <i class="fa-brands fa-whatsapp"></i>
+                </button>
+
+            </form>
+
+        </div>
+
     </div>
+
+</section>
+
+<!-- BIRTHDAY COMBO -->
+
+<section class="section birthday-section" id="birthday">
+
+    <div class="container birthday-grid">
+
+        <img
+            src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=1100&q=85"
+            alt="Birthday cake and celebration">
+
+        <div class="birthday-content">
+
+            <span class="script-text">Make their day extra special</span>
+
+            <h2>Flowers + Cake = Perfect Birthday Surprise!</h2>
+
+            <p>
+                Make birthdays unforgettable with beautiful flower
+                bouquets paired with delicious cakes and thoughtful
+                little surprises.
+            </p>
+
+            <div class="birthday-points">
+
+                <div>
+                    <i class="fa-solid fa-cake-candles"></i>
+                    Birthday Cake
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-spa"></i>
+                    Flower Bouquet
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-gift"></i>
+                    Gift Add-ons
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    Message Card
+                </div>
+
+            </div>
+
+            <a href="#products" class="btn">
+                EXPLORE BIRTHDAY COMBOS
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="section" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="small-title">More Than Just Flowers</span>
+
+            <h2>Our Special Services</h2>
+
+            <p>
+                We help you turn thoughtful ideas into beautiful
+                floral gifts and memorable surprises.
+            </p>
+
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+
+                <h3>Custom Bouquet Design</h3>
+
+                <p>
+                    Choose flowers, colours, wrapping and details
+                    to create your own personalised bouquet.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-cake-candles"></i>
+                </div>
+
+                <h3>Birthday Combos</h3>
+
+                <p>
+                    Celebrate someone special with flowers,
+                    birthday cakes and thoughtful gift combinations.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+
+                <h3>Gift Wrapping</h3>
+
+                <p>
+                    Beautiful wrapping styles and personal message
+                    cards to make your gift extra special.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <h3>Surprise Arrangements</h3>
+
+                <p>
+                    Plan a sweet surprise for birthdays,
+                    anniversaries, proposals and celebrations.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-ring"></i>
+                </div>
+
+                <h3>Event Flowers</h3>
+
+                <p>
+                    Floral arrangements for weddings, parties,
+                    engagements and special occasions.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-truck"></i>
+                </div>
+
+                <h3>Delivery Enquiries</h3>
+
+                <p>
+                    Contact us to discuss delivery availability,
+                    timing and arrangements for your order.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="section gallery-section" id="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="small-title">A Little Floral Inspiration</span>
+
+            <h2>Our Flower Gallery</h2>
+
+            <p>
+                Explore beautiful floral inspiration for your
+                next gift, celebration or special moment.
+            </p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85"
+                    alt="Colourful flower arrangement">
+                <div class="gallery-caption">Beautiful Blooms</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=700&q=80"
+                    alt="Single flower">
+                <div class="gallery-caption">Simple Love</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=80"
+                    alt="Floral gift">
+                <div class="gallery-caption">Gift With Love</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=80"
+                    alt="Wedding flowers">
+                <div class="gallery-caption">Elegant Flowers</div>
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80"
+                    alt="Large bouquet">
+                <div class="gallery-caption">Grand Bouquets</div>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- TESTIMONIALS -->
 
 <section class="section">
+
     <div class="container">
 
         <div class="section-heading">
-            <span>Customer Love</span>
-            <h2>What People Say</h2>
+
+            <span class="small-title">Sweet Words</span>
+
+            <h2>Love From Our Customers</h2>
+
             <p>
-                A beautiful haircare experience begins with finding
-                products that fit your routine.
+                Beautiful flowers make beautiful memories.
+                Here are some sample customer reviews.
             </p>
+
         </div>
 
         <div class="testimonial-grid">
 
             <div class="testimonial">
+
                 <div class="stars">★★★★★</div>
+
                 <p>
-                    "I love having different haircare options in one place.
-                    The product categories make it easy to explore."
+                    "The bouquet was so pretty and the wrapping
+                    was absolutely lovely. Such a beautiful gift!"
                 </p>
+
                 <div class="customer">
                     <div class="customer-avatar">A</div>
                     <div>
                         <strong>Customer One</strong>
-                        <small>ABR Haircare Customer</small>
+                        <small>Flower Lover</small>
                     </div>
                 </div>
+
             </div>
 
             <div class="testimonial">
+
                 <div class="stars">★★★★★</div>
+
                 <p>
-                    "The website is simple to use and I can easily
-                    find the products I am looking for."
+                    "I love the idea of customised bouquets.
+                    It makes gifting more personal and meaningful."
                 </p>
+
                 <div class="customer">
                     <div class="customer-avatar">S</div>
                     <div>
                         <strong>Customer Two</strong>
-                        <small>ABR Haircare Customer</small>
+                        <small>Happy Customer</small>
                     </div>
                 </div>
+
             </div>
 
             <div class="testimonial">
+
                 <div class="stars">★★★★★</div>
+
                 <p>
-                    "I enjoy exploring the different hair oils,
-                    masks and accessories. Such a lovely collection."
+                    "The flower and birthday cake combination
+                    is such a sweet idea for surprising someone."
                 </p>
+
                 <div class="customer">
                     <div class="customer-avatar">R</div>
                     <div>
                         <strong>Customer Three</strong>
-                        <small>ABR Haircare Customer</small>
+                        <small>Flower Lover</small>
                     </div>
                 </div>
+
             </div>
 
         </div>
+
     </div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="section faq-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="small-title">Need To Know?</span>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p>
+                Some helpful information before placing your order.
+            </p>
+
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    Can I customise my own bouquet?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Yes! You can request your preferred flowers,
+                    colours, bouquet size, wrapping and message card
+                    using our custom bouquet form.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    Can I order flowers with a birthday cake?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Yes. You can enquire about birthday combinations
+                    that include a bouquet, cake and other gift items.
+                    Availability and final pricing will be confirmed.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    Do you offer artificial flower bouquets?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Yes. Explore our artificial flower category
+                    for decorative arrangements and longer-lasting gifts.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    How can I make a payment?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Contact ABR Flowers at 9780654543 to confirm
+                    payment instructions and your order details.
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <div class="faq-question">
+                    Can I order a bouquet for a special event?
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div class="faq-answer">
+                    Yes. Contact us to discuss flowers for weddings,
+                    engagements, birthdays and other celebrations.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- NEWSLETTER -->
 
 <section class="newsletter">
+
     <div class="container">
-        <h2>Stay In The Haircare Loop</h2>
-        <p>Subscribe for updates, new arrivals and haircare inspiration.</p>
+
+        <span class="script-text">Stay in bloom</span>
+
+        <h2>Get A Little More Flower Love.</h2>
+
+        <p>
+            Subscribe for new collections, floral inspiration
+            and special announcements.
+        </p>
 
         <form class="newsletter-form" id="newsletterForm">
-            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
-            <button type="submit">SUBSCRIBE</button>
+
+            <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter your email address"
+                required>
+
+            <button type="submit">
+                SUBSCRIBE
+            </button>
+
         </form>
+
     </div>
+
 </section>
 
 <!-- CONTACT -->
 
 <section class="section" id="contact">
+
     <div class="container">
 
         <div class="section-heading">
-            <span>We'd Love To Hear From You</span>
-            <h2>Contact ABR Haircare</h2>
+
+            <span class="small-title">We Are Here For You</span>
+
+            <h2>Contact ABR Flowers</h2>
+
             <p>
-                Have a question about a product or your order?
-                Get in touch with us.
+                Have a question, a special request or an idea
+                for your dream bouquet? Let's talk!
             </p>
+
         </div>
 
         <div class="contact-grid">
 
             <div class="contact-details">
-                <h3>Let's Talk Haircare.</h3>
+
+                <h3>Let's Make Someone Smile.</h3>
 
                 <p>
-                    Contact us for product information, order enquiries
-                    and assistance with your shopping experience.
+                    Contact us for product enquiries, customised
+                    bouquets, birthday combos, orders and payments.
                 </p>
 
                 <div class="contact-line">
@@ -1846,501 +2866,554 @@ footer {
                 </div>
 
                 <div class="contact-line">
-                    <i class="fa-solid fa-clock"></i>
+                    <i class="fa-solid fa-spa"></i>
                     <div>
-                        <strong>Customer Support</strong><br>
-                        <span>Contact us for assistance</span>
+                        <strong>ABR Flowers</strong><br>
+                        <span>Flowers for every special moment.</span>
                     </div>
                 </div>
 
                 <a
                     href="https://wa.me/9779780654543"
                     target="_blank"
-                    class="primary-btn"
-                    style="background:white;color:#30452e;border-color:white;margin-top:15px;">
-                    <i class="fa-brands fa-whatsapp"></i> CHAT ON WHATSAPP
+                    class="btn btn-light"
+                    style="margin-top:15px;">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+                    CHAT WITH US
+
                 </a>
+
             </div>
 
             <form class="contact-form" id="contactForm">
-                <input type="text" id="contactName" placeholder="Your name" required>
-                <input type="email" id="contactEmail" placeholder="Your email address" required>
-                <input type="text" id="contactSubject" placeholder="Subject" required>
-                <textarea id="contactMessage" placeholder="Write your message..." required></textarea>
-                <button type="submit" class="primary-btn">
-                    SEND MESSAGE <i class="fa-solid fa-paper-plane"></i>
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Your name"
+                    required>
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="Your email address"
+                    required>
+
+                <input
+                    type="text"
+                    id="contactSubject"
+                    placeholder="Subject"
+                    required>
+
+                <textarea
+                    id="contactMessage"
+                    placeholder="Write your message..."
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    SEND MESSAGE
+                    <i class="fa-solid fa-paper-plane"></i>
                 </button>
+
             </form>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- FOOTER -->
 
 <footer>
+
     <div class="container">
 
         <div class="footer-grid">
 
             <div class="footer-brand">
-                <h2>ABR Haircare</h2>
+
+                <h2>ABR Flowers ♡</h2>
+
                 <p>
-                    Your destination for haircare essentials.
-                    Discover products for cleansing, nourishment,
-                    repair, styling and everyday care.
+                    Flowers are the sweetest way to express
+                    your feelings. Let us help you make every
+                    moment more beautiful with flowers and gifts.
                 </p>
 
                 <div class="social-links">
-                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="https://wa.me/9779780654543" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://wa.me/9779780654543" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
                 </div>
+
             </div>
 
             <div class="footer-column">
+
                 <h4>Quick Links</h4>
+
                 <a href="#home">Home</a>
                 <a href="#categories">Categories</a>
-                <a href="#products">Our Products</a>
-                <a href="#about">About Us</a>
-                <a href="#contact">Contact</a>
+                <a href="#products">Shop Flowers</a>
+                <a href="#custom">Customisation</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact Us</a>
+
             </div>
 
             <div class="footer-column">
-                <h4>Categories</h4>
-                <a href="#products" data-footer-category="shampoo">Shampoo</a>
-                <a href="#products" data-footer-category="conditioner">Conditioner</a>
-                <a href="#products" data-footer-category="serum">Hair Serum</a>
-                <a href="#products" data-footer-category="mask">Hair Masks</a>
-                <a href="#products" data-footer-category="oil">Hair Oils</a>
-                <a href="#products" data-footer-category="accessory">Accessories</a>
+
+                <h4>Our Products</h4>
+
+                <a href="#products" data-footer-category="single">Single Flowers</a>
+                <a href="#products" data-footer-category="small">Small Bouquets</a>
+                <a href="#products" data-footer-category="big">Big Bouquets</a>
+                <a href="#products" data-footer-category="mixed">Mixed Bouquets</a>
+                <a href="#products" data-footer-category="artificial">Artificial Flowers</a>
+                <a href="#products" data-footer-category="birthday">Birthday Combos</a>
+
             </div>
 
             <div class="footer-column">
-                <h4>Contact & Payments</h4>
+
+                <h4>Orders & Payments</h4>
+
                 <a href="https://wa.me/9779780654543">WhatsApp: 9780654543</a>
                 <a href="#contact">Payment Enquiries</a>
-                <a href="#contact">Order Support</a>
+                <a href="#custom">Custom Orders</a>
+                <a href="#birthday">Birthday Combos</a>
+
             </div>
 
         </div>
 
         <div class="footer-bottom">
-            <span>© <span id="year"></span> ABR Haircare. All Rights Reserved.</span>
-            <span>Made with <i class="fa-solid fa-heart" style="color:#d98b82;"></i> for beautiful hair.</span>
+
+            <span>
+                © <span id="year"></span> ABR Flowers. All Rights Reserved.
+            </span>
+
+            <span>
+                Made with <i class="fa-solid fa-heart" style="color:#ed9ba9;"></i>
+                and flowers.
+            </span>
+
         </div>
 
     </div>
+
 </footer>
 
-<!-- CART -->
+<!-- CART OVERLAY -->
 
 <div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- CART DRAWER -->
 
 <aside class="cart-drawer" id="cartDrawer">
 
     <div class="cart-header">
-        <h3>Your Shopping Bag</h3>
+
+        <h3>Your Flower Basket</h3>
+
         <button class="close-cart" id="closeCart" aria-label="Close cart">
             <i class="fa-solid fa-xmark"></i>
         </button>
+
     </div>
 
     <div class="cart-items" id="cartItems">
+
         <div class="empty-cart">
-            <i class="fa-solid fa-bag-shopping"></i>
-            <h3>Your bag is empty</h3>
-            <p>Add something lovely to your haircare routine.</p>
+            <i class="fa-solid fa-basket-shopping"></i>
+            <h3>Your basket is empty</h3>
+            <p>Add some beautiful flowers!</p>
         </div>
+
     </div>
 
     <div class="cart-footer">
+
         <div class="cart-total">
-            <span>Total</span>
+            <span>Total Amount</span>
             <span id="cartTotal">NPR 0</span>
         </div>
 
         <button class="checkout-btn" id="checkoutBtn">
-            <i class="fa-brands fa-whatsapp"></i> ORDER ON WHATSAPP
+            <i class="fa-brands fa-whatsapp"></i>
+            ORDER ON WHATSAPP
         </button>
 
         <p class="payment-note">
             Contact 9780654543 for payment and order confirmation.
         </p>
+
     </div>
 
 </aside>
 
-<div class="toast" id="toast">Product added to your bag!</div>
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <img src="" id="lightboxImage" alt="Flower gallery preview">
+
+</div>
+
+<!-- TOAST -->
+
+<div class="toast" id="toast">
+    Added to your flower basket!
+</div>
+
+<!-- FLOATING WHATSAPP -->
 
 <a
     class="whatsapp-float"
     href="https://wa.me/9779780654543"
     target="_blank"
-    aria-label="Chat with ABR Haircare on WhatsApp">
+    aria-label="Chat with ABR Flowers">
+
     <i class="fa-brands fa-whatsapp"></i>
+
 </a>
 
+<!-- JAVASCRIPT AND JQUERY -->
+
 <script>
-/* =========================================
-   ABR HAIRCARE WEBSITE JAVASCRIPT
-   ========================================= */
 
 $(document).ready(function() {
 
     "use strict";
 
-    /* =====================================
-       PRODUCT IMAGE SOURCES
-       These are real product photographs.
-       External image availability can vary.
-       ===================================== */
-
-    const images = {
-
-        shampoo:
-        "https://miin-cosmetics.de/10056-large_default/real-argan-repairing-shampoo.jpg",
-
-        shampoo2:
-        "https://media.drnutrition.com/media/4Lw6uE6j7xWvlKSGnFiZhM1tdNb7r6cc1hHmjCek.jpg",
-
-        conditioner:
-        "https://www.barclayitaly.com/cdn/shop/files/Conditioner_Det.png?v=1733590823",
-
-        serum:
-        "https://meqnes.fr/cdn/shop/files/hair-serum.jpg?v=1741114294",
-
-        serum2:
-        "https://static.wixstatic.com/media/3ae8a9_f9b47c2762a54313b39ff1243124bd73~mv2.jpg/v1/fill/w_596%2Ch_836%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3ae8a9_f9b47c2762a54313b39ff1243124bd73~mv2.jpg",
-
-        mask:
-        "https://theabeauty.si/cdn/shop/files/1_45d42b95-7a46-49db-84dc-e73c196ed1ee.png?v=1763759155&width=533",
-
-        oil:
-        "https://gisou.com/cdn/shop/files/02_HIHO_50ml_PG_PACKSHOT1_D_2c3a3c35-e3cd-4f63-af34-52d26593677c.jpg?v=1747651974&width=2400",
-
-        accessory:
-        "https://cdn.shopify.com/s/files/1/0744/1206/5010/files/Best_Hair_Clips_Scrunchies_to_Sell_Online_Ultimate_Dropshipping_Guide_I.png?v=1768358015",
-
-        accessories2:
-        "https://media.home.bargains/product-images/8/6/4/4/86449bf8b7866f699d56ae019ba711712bddbab2.png?fit=cover&x=630&y=630"
-    };
-
-
-    /* =====================================
-       PRODUCT DATABASE
-       Prices are in Nepalese Rupees.
-       ===================================== */
+    /* ======================================
+       ABR FLOWERS PRODUCT DATABASE
+    ====================================== */
 
     const products = [
 
         {
             id: 1,
-            name: "Argan Repair Shampoo",
-            category: "shampoo",
-            price: 850,
-            image: images.shampoo,
-            tag: "Repair",
-            description: "For dry and damaged hair."
+            name: "Classic Red Rose",
+            category: "single",
+            price: 150,
+            image: "https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=700&q=85",
+            tag: "Romantic",
+            description: "A beautiful single red rose."
         },
 
         {
             id: 2,
-            name: "Nourishing Botanical Shampoo",
-            category: "shampoo",
-            price: 750,
-            image: images.shampoo2,
-            tag: "Nourishing",
-            description: "A nourishing everyday cleansing option."
+            name: "Elegant White Rose",
+            category: "single",
+            price: 160,
+            image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=700&q=85",
+            tag: "Elegant",
+            description: "A lovely white flower for special moments."
         },
 
         {
             id: 3,
-            name: "Anti-Dandruff Shampoo",
-            category: "shampoo",
-            price: 690,
-            image: images.shampoo,
-            tag: "Scalp Care",
-            description: "For a scalp-focused haircare routine."
+            name: "Pink Rose",
+            category: "single",
+            price: 150,
+            image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=700&q=85",
+            tag: "Popular",
+            description: "A sweet pink flower full of charm."
         },
 
         {
             id: 4,
-            name: "Hydrating Shampoo",
-            category: "shampoo",
-            price: 790,
-            image: images.shampoo2,
-            tag: "Hydration",
-            description: "For hair that feels dry."
+            name: "Yellow Sunflower",
+            category: "single",
+            price: 180,
+            image: "https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=700&q=85",
+            tag: "Bright",
+            description: "A cheerful sunflower for happy days."
         },
 
         {
             id: 5,
-            name: "Smooth & Shine Shampoo",
-            category: "shampoo",
-            price: 820,
-            image: images.shampoo,
-            tag: "Shine",
-            description: "For a smooth-looking finish."
+            name: "Mini Pink Rose Bouquet",
+            category: "small",
+            price: 550,
+            image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=700&q=85",
+            tag: "Cute",
+            description: "A small bouquet of beautiful pink roses."
         },
 
         {
             id: 6,
-            name: "Strengthening Shampoo",
-            category: "shampoo",
-            price: 880,
-            image: images.shampoo2,
-            tag: "Strength",
-            description: "For a strengthening haircare routine."
+            name: "Sweet Red Rose Bouquet",
+            category: "small",
+            price: 650,
+            image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=85",
+            tag: "Romantic",
+            description: "A charming bouquet for someone special."
         },
 
         {
             id: 7,
-            name: "Keratin Conditioner",
-            category: "conditioner",
-            price: 950,
-            image: images.conditioner,
-            tag: "Popular",
-            description: "For softer, smoother-feeling hair."
+            name: "Pastel Flower Mini Bouquet",
+            category: "small",
+            price: 700,
+            image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85",
+            tag: "Pastel",
+            description: "A delicate mix of pastel flowers."
         },
 
         {
             id: 8,
-            name: "Daily Moisture Conditioner",
-            category: "conditioner",
-            price: 780,
-            image: images.conditioner,
-            tag: "Daily Care",
-            description: "A simple everyday conditioning step."
+            name: "Baby's Breath Mini Bouquet",
+            category: "small",
+            price: 600,
+            image: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85",
+            tag: "Aesthetic",
+            description: "A dreamy and delicate little bouquet."
         },
 
         {
             id: 9,
-            name: "Repair Conditioner",
-            category: "conditioner",
-            price: 890,
-            image: images.conditioner,
-            tag: "Repair",
-            description: "For dry and damaged lengths."
+            name: "Grand Red Rose Bouquet",
+            category: "big",
+            price: 2500,
+            image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=85",
+            tag: "Premium",
+            description: "A grand arrangement of romantic red roses."
         },
 
         {
             id: 10,
-            name: "Anti-Frizz Conditioner",
-            category: "conditioner",
-            price: 920,
-            image: images.conditioner,
-            tag: "Smooth",
-            description: "For frizz-prone hair."
+            name: "Luxury Pink Bouquet",
+            category: "big",
+            price: 2800,
+            image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=700&q=85",
+            tag: "Luxury",
+            description: "A large and elegant pink flower bouquet."
         },
 
         {
             id: 11,
-            name: "Argan Hair Serum",
-            category: "serum",
-            price: 1100,
-            image: images.serum,
-            tag: "Best Seller",
-            description: "For shine and smooth-looking hair."
+            name: "White Dream Bouquet",
+            category: "big",
+            price: 2600,
+            image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85",
+            tag: "Elegant",
+            description: "A sophisticated white floral arrangement."
         },
 
         {
             id: 12,
-            name: "Hair Growth Care Serum",
-            category: "serum",
-            price: 1250,
-            image: images.serum2,
-            tag: "Hair Care",
-            description: "A targeted scalp-care product."
+            name: "Sunshine Grand Bouquet",
+            category: "big",
+            price: 2400,
+            image: "https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=700&q=85",
+            tag: "Bright",
+            description: "A colourful and cheerful large bouquet."
         },
 
         {
             id: 13,
-            name: "Anti-Frizz Shine Serum",
-            category: "serum",
-            price: 990,
-            image: images.serum,
-            tag: "Smooth",
-            description: "For a polished hair finish."
+            name: "Rainbow Mixed Bouquet",
+            category: "mixed",
+            price: 1500,
+            image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85",
+            tag: "Colourful",
+            description: "A lively mix of colourful fresh flowers."
         },
 
         {
             id: 14,
-            name: "Leave-In Hair Serum",
-            category: "serum",
-            price: 1050,
-            image: images.serum2,
-            tag: "Leave-In",
-            description: "A leave-in styling and care step."
+            name: "Pink and White Mix",
+            category: "mixed",
+            price: 1350,
+            image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=85",
+            tag: "Romantic",
+            description: "A pretty pink and white floral combination."
         },
 
         {
             id: 15,
-            name: "Deep Repair Hair Mask",
-            category: "mask",
-            price: 1150,
-            image: images.mask,
-            tag: "Deep Care",
-            description: "A deep-conditioning haircare step."
+            name: "Sunflower and Rose Mix",
+            category: "mixed",
+            price: 1650,
+            image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=85",
+            tag: "Unique",
+            description: "A cheerful combination of roses and sunflowers."
         },
 
         {
             id: 16,
-            name: "Hydrating Hair Mask",
-            category: "mask",
-            price: 980,
-            image: images.mask,
-            tag: "Hydration",
-            description: "For dry-feeling hair lengths."
+            name: "Pastel Garden Bouquet",
+            category: "mixed",
+            price: 1800,
+            image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=700&q=85",
+            tag: "Aesthetic",
+            description: "A dreamy garden-inspired flower arrangement."
         },
 
         {
             id: 17,
-            name: "Keratin Smooth Hair Mask",
-            category: "mask",
+            name: "Artificial Pink Rose Bouquet",
+            category: "artificial",
             price: 1200,
-            image: images.mask,
-            tag: "Keratin",
-            description: "For smoother-looking hair."
+            image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=85",
+            tag: "Long Lasting",
+            description: "Decorative artificial pink rose arrangement."
         },
 
         {
             id: 18,
-            name: "Nourishing Cream Mask",
-            category: "mask",
-            price: 1050,
-            image: images.mask,
-            tag: "Nourishing",
-            description: "For an extra conditioning step."
+            name: "Artificial White Bouquet",
+            category: "artificial",
+            price: 1350,
+            image: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85",
+            tag: "Elegant",
+            description: "A decorative white floral arrangement."
         },
 
         {
             id: 19,
-            name: "Honey Infused Hair Oil",
-            category: "oil",
-            price: 1450,
-            image: images.oil,
-            tag: "Premium",
-            description: "A nourishing hair oil."
+            name: "Artificial Tulip Bouquet",
+            category: "artificial",
+            price: 1500,
+            image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85",
+            tag: "Trendy",
+            description: "A lovely decorative tulip-inspired bouquet."
         },
 
         {
             id: 20,
-            name: "Argan Hair Oil",
-            category: "oil",
-            price: 950,
-            image: images.oil,
-            tag: "Argan",
-            description: "For soft and shiny-looking hair."
+            name: "Artificial Mixed Flowers",
+            category: "artificial",
+            price: 1600,
+            image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=700&q=85",
+            tag: "Decor",
+            description: "A colourful artificial floral arrangement."
         },
 
         {
             id: 21,
-            name: "Coconut Hair Oil",
-            category: "oil",
-            price: 650,
-            image: images.oil,
-            tag: "Classic",
-            description: "A traditional haircare staple."
+            name: "Korean Style Bouquet",
+            category: "trendy",
+            price: 1400,
+            image: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=85",
+            tag: "Trending",
+            description: "A stylish modern wrapped bouquet."
         },
 
         {
             id: 22,
-            name: "Rosemary Scalp Oil",
-            category: "oil",
-            price: 850,
-            image: images.oil,
-            tag: "Scalp Care",
-            description: "For a scalp massage routine."
+            name: "Luxury Wrapping Bouquet",
+            category: "trendy",
+            price: 1900,
+            image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=700&q=85",
+            tag: "Luxury",
+            description: "A trendy bouquet with elegant wrapping."
         },
 
         {
             id: 23,
-            name: "Wooden Wide-Tooth Comb",
-            category: "accessory",
-            price: 350,
-            image: images.accessory,
-            tag: "Everyday",
-            description: "A wide-tooth detangling comb."
+            name: "Pastel Aesthetic Bouquet",
+            category: "trendy",
+            price: 1700,
+            image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85",
+            tag: "Aesthetic",
+            description: "A soft pastel arrangement for modern gifting."
         },
 
         {
             id: 24,
-            name: "Satin Hair Scrunchies",
-            category: "accessory",
-            price: 250,
-            image: images.accessory,
-            tag: "Soft Style",
-            description: "Soft fabric hair ties."
+            name: "Signature Ribbon Bouquet",
+            category: "trendy",
+            price: 1800,
+            image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=700&q=85",
+            tag: "Signature",
+            description: "A statement bouquet with beautiful wrapping."
         },
 
         {
             id: 25,
-            name: "Claw Hair Clips Set",
-            category: "accessory",
-            price: 400,
-            image: images.accessory,
-            tag: "Trending",
-            description: "Stylish everyday hair clips."
+            name: "Birthday Mini Combo",
+            category: "birthday",
+            price: 1800,
+            image: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=700&q=85",
+            tag: "Birthday",
+            description: "A mini flower bouquet and birthday cake combo."
         },
 
         {
             id: 26,
-            name: "Scalp Massager Brush",
-            category: "accessory",
-            price: 450,
-            image: images.accessories2,
-            tag: "Scalp Care",
-            description: "A scalp massage accessory."
+            name: "Birthday Rose and Cake Combo",
+            category: "birthday",
+            price: 2500,
+            image: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=700&q=85",
+            tag: "Best Seller",
+            description: "A romantic rose bouquet with a birthday cake."
         },
 
         {
             id: 27,
-            name: "Pastel Hair Clip Set",
-            category: "accessory",
-            price: 300,
-            image: images.accessory,
-            tag: "Cute Style",
-            description: "Colourful styling accessories."
+            name: "Luxury Birthday Surprise",
+            category: "birthday",
+            price: 3500,
+            image: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=85",
+            tag: "Luxury",
+            description: "A premium flower and gift birthday combination."
         },
 
         {
             id: 28,
-            name: "No-Crease Hair Ties",
-            category: "accessory",
-            price: 220,
-            image: images.accessory,
-            tag: "Daily Use",
-            description: "Hair ties for everyday styling."
+            name: "Pink Birthday Celebration Combo",
+            category: "birthday",
+            price: 2900,
+            image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=85",
+            tag: "Celebration",
+            description: "Pink flowers, cake and a sweet surprise."
         },
 
         {
             id: 29,
-            name: "Detangling Hair Brush",
-            category: "accessory",
-            price: 550,
-            image: images.accessories2,
-            tag: "Detangling",
-            description: "An everyday brushing accessory."
+            name: "Anniversary Flower Gift",
+            category: "gift",
+            price: 2200,
+            image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=85",
+            tag: "Anniversary",
+            description: "A thoughtful bouquet for a special anniversary."
         },
 
         {
             id: 30,
-            name: "Satin Hair Accessory Set",
-            category: "accessory",
-            price: 650,
-            image: images.accessory,
-            tag: "Gift Set",
-            description: "A selection of hair accessories."
+            name: "Congratulations Flower Gift",
+            category: "gift",
+            price: 1600,
+            image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=700&q=85",
+            tag: "Celebrate",
+            description: "A lovely gift for celebrating achievements."
         }
 
     ];
 
 
-    /* =====================================
-       APP STATE
-       ===================================== */
+    /* ======================================
+       WEBSITE STATE
+    ====================================== */
 
     let cart = [];
 
@@ -2350,10 +3423,12 @@ $(document).ready(function() {
 
     let currentSort = "default";
 
+    let toastTimer;
 
-    /* =====================================
-       FORMAT CURRENCY
-       ===================================== */
+
+    /* ======================================
+       PRICE FORMAT
+    ====================================== */
 
     function formatPrice(amount) {
 
@@ -2362,31 +3437,9 @@ $(document).ready(function() {
     }
 
 
-    /* =====================================
-       PRODUCT IMAGE FALLBACK
-       ===================================== */
-
-    function fallbackImage(imageElement, category) {
-
-        const fallback = {
-            shampoo: images.shampoo,
-            conditioner: images.conditioner,
-            serum: images.serum,
-            mask: images.mask,
-            oil: images.oil,
-            accessory: images.accessory
-        };
-
-        imageElement.onerror = null;
-
-        imageElement.src = fallback[category] || images.shampoo;
-
-    }
-
-
-    /* =====================================
+    /* ======================================
        DISPLAY PRODUCTS
-       ===================================== */
+    ====================================== */
 
     function displayProducts() {
 
@@ -2396,16 +3449,15 @@ $(document).ready(function() {
                 currentCategory === "all" ||
                 product.category === currentCategory;
 
-            const searchable =
-                (
-                    product.name + " " +
-                    product.category + " " +
-                    product.description + " " +
-                    product.tag
-                ).toLowerCase();
+            const searchContent = (
+                product.name + " " +
+                product.category + " " +
+                product.description + " " +
+                product.tag
+            ).toLowerCase();
 
             const matchesSearch =
-                searchable.includes(searchTerm.toLowerCase());
+                searchContent.includes(searchTerm.toLowerCase());
 
             return matchesCategory && matchesSearch;
 
@@ -2444,12 +3496,14 @@ $(document).ready(function() {
 
         }
 
+
         $("#noProducts").hide();
 
 
         filtered.forEach(function(product) {
 
             const card = `
+
                 <article class="product-card">
 
                     <div class="product-image">
@@ -2457,15 +3511,16 @@ $(document).ready(function() {
                         <img
                             src="${product.image}"
                             alt="${product.name}"
-                            loading="lazy"
-                            onerror="this.onerror=null;this.src='${images.shampoo}'">
+                            loading="lazy">
 
-                        <span class="product-tag">${product.tag}</span>
+                        <span class="product-tag">
+                            ${product.tag}
+                        </span>
 
                         <button
-                            class="wishlist-btn"
+                            class="wishlist"
                             data-id="${product.id}"
-                            aria-label="Add to wishlist">
+                            aria-label="Add to favourites">
 
                             <i class="fa-regular fa-heart"></i>
 
@@ -2496,7 +3551,7 @@ $(document).ready(function() {
                                 data-id="${product.id}">
 
                                 <i class="fa-solid fa-plus"></i>
-                                ADD
+                                ADD TO CART
 
                             </button>
 
@@ -2505,6 +3560,7 @@ $(document).ready(function() {
                     </div>
 
                 </article>
+
             `;
 
             grid.append(card);
@@ -2514,11 +3570,11 @@ $(document).ready(function() {
     }
 
 
-    /* =====================================
+    /* ======================================
        FILTER BUTTONS
-       ===================================== */
+    ====================================== */
 
-    $(".filter-btn").on("click", function() {
+    $(".filter-btn").on("click",function() {
 
         $(".filter-btn").removeClass("active");
 
@@ -2531,11 +3587,11 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
-       CATEGORY CARD FILTERING
-       ===================================== */
+    /* ======================================
+       CATEGORY CARDS
+    ====================================== */
 
-    $(".category-card").on("click", function() {
+    $(".category-card").on("click",function() {
 
         currentCategory = $(this).data("category");
 
@@ -2546,18 +3602,18 @@ $(document).ready(function() {
 
         displayProducts();
 
-        $("html, body").animate({
-            scrollTop: $("#products").offset().top - 75
-        }, 500);
+        $("html,body").animate({
+            scrollTop: $("#products").offset().top - 80
+        },500);
 
     });
 
 
-    /* =====================================
-       SEARCH PRODUCTS
-       ===================================== */
+    /* ======================================
+       SEARCH
+    ====================================== */
 
-    $("#productSearch").on("input", function() {
+    $("#productSearch").on("input",function() {
 
         searchTerm = $(this).val();
 
@@ -2566,11 +3622,11 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
-       SORT PRODUCTS
-       ===================================== */
+    /* ======================================
+       SORT
+    ====================================== */
 
-    $("#sortProducts").on("change", function() {
+    $("#sortProducts").on("change",function() {
 
         currentSort = $(this).val();
 
@@ -2579,25 +3635,29 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
+    /* ======================================
        ADD TO CART
-       ===================================== */
+    ====================================== */
 
-    $(document).on("click", ".add-cart", function() {
+    $(document).on("click",".add-cart",function() {
 
         const productId = Number($(this).data("id"));
 
-        const product = products.find(p => p.id === productId);
+        const product = products.find(
+            item => item.id === productId
+        );
 
         if (!product) return;
 
 
-        const existing = cart.find(item => item.id === productId);
+        const existing = cart.find(
+            item => item.id === productId
+        );
 
 
         if (existing) {
 
-            existing.quantity += 1;
+            existing.quantity++;
 
         } else {
 
@@ -2611,42 +3671,44 @@ $(document).ready(function() {
 
         updateCart();
 
-        showToast(product.name + " added to bag!");
+        showToast(product.name + " added to your basket!");
 
     });
 
 
-    /* =====================================
+    /* ======================================
        UPDATE CART
-       ===================================== */
+    ====================================== */
 
     function updateCart() {
 
-        const totalQuantity = cart.reduce(
+        const count = cart.reduce(
             (sum,item) => sum + item.quantity,
             0
         );
 
-        $("#cartCount").text(totalQuantity);
+        $("#cartCount").text(count);
 
 
-        const cartContainer = $("#cartItems");
+        const container = $("#cartItems");
 
-        cartContainer.empty();
+        container.empty();
 
 
         if (cart.length === 0) {
 
-            cartContainer.html(`
+            container.html(`
+
                 <div class="empty-cart">
 
-                    <i class="fa-solid fa-bag-shopping"></i>
+                    <i class="fa-solid fa-basket-shopping"></i>
 
-                    <h3>Your bag is empty</h3>
+                    <h3>Your basket is empty</h3>
 
-                    <p>Add something lovely to your haircare routine.</p>
+                    <p>Add some beautiful flowers!</p>
 
                 </div>
+
             `);
 
         }
@@ -2657,15 +3719,18 @@ $(document).ready(function() {
 
         cart.forEach(function(item) {
 
-            total += item.price * item.quantity;
+            const subtotal = item.price * item.quantity;
+
+            total += subtotal;
 
 
-            const cartItem = `
+            const html = `
 
                 <div class="cart-item">
 
-                    <img src="${item.image}" alt="${item.name}"
-                         onerror="this.onerror=null;this.src='${images.shampoo}'">
+                    <img
+                        src="${item.image}"
+                        alt="${item.name}">
 
                     <div>
 
@@ -2706,7 +3771,7 @@ $(document).ready(function() {
 
             `;
 
-            cartContainer.append(cartItem);
+            container.append(html);
 
         });
 
@@ -2716,15 +3781,17 @@ $(document).ready(function() {
     }
 
 
-    /* =====================================
+    /* ======================================
        INCREASE QUANTITY
-       ===================================== */
+    ====================================== */
 
-    $(document).on("click", ".quantity-plus", function() {
+    $(document).on("click",".quantity-plus",function() {
 
         const id = Number($(this).data("id"));
 
-        const item = cart.find(p => p.id === id);
+        const item = cart.find(
+            product => product.id === id
+        );
 
         if (item) {
 
@@ -2737,15 +3804,17 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
+    /* ======================================
        DECREASE QUANTITY
-       ===================================== */
+    ====================================== */
 
-    $(document).on("click", ".quantity-minus", function() {
+    $(document).on("click",".quantity-minus",function() {
 
         const id = Number($(this).data("id"));
 
-        const item = cart.find(p => p.id === id);
+        const item = cart.find(
+            product => product.id === id
+        );
 
         if (!item) return;
 
@@ -2755,7 +3824,9 @@ $(document).ready(function() {
 
         if (item.quantity <= 0) {
 
-            cart = cart.filter(p => p.id !== id);
+            cart = cart.filter(
+                product => product.id !== id
+            );
 
         }
 
@@ -2765,26 +3836,28 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
-       REMOVE ITEM
-       ===================================== */
+    /* ======================================
+       REMOVE CART ITEM
+    ====================================== */
 
-    $(document).on("click", ".remove-item", function() {
+    $(document).on("click",".remove-item",function() {
 
         const id = Number($(this).data("id"));
 
-        cart = cart.filter(item => item.id !== id);
+        cart = cart.filter(
+            product => product.id !== id
+        );
 
         updateCart();
 
-        showToast("Item removed from bag.");
+        showToast("Product removed from basket.");
 
     });
 
 
-    /* =====================================
+    /* ======================================
        OPEN CART
-       ===================================== */
+    ====================================== */
 
     function openCart() {
 
@@ -2797,9 +3870,9 @@ $(document).ready(function() {
     }
 
 
-    /* =====================================
+    /* ======================================
        CLOSE CART
-       ===================================== */
+    ====================================== */
 
     function closeCart() {
 
@@ -2819,22 +3892,23 @@ $(document).ready(function() {
     $("#cartOverlay").on("click",closeCart);
 
 
-    /* =====================================
+    /* ======================================
        WHATSAPP CHECKOUT
-       ===================================== */
+    ====================================== */
 
     $("#checkoutBtn").on("click",function() {
 
         if (cart.length === 0) {
 
-            showToast("Your shopping bag is empty.");
+            showToast("Your basket is empty!");
 
             return;
 
         }
 
 
-        let message = "Hello ABR Haircare! I would like to place an order.%0A%0A";
+        let message =
+            "Hello ABR Flowers! I would like to place an order.%0A%0A";
 
         let total = 0;
 
@@ -2848,7 +3922,7 @@ $(document).ready(function() {
             message +=
                 (index + 1) + ". " +
                 item.name +
-                " | Qty: " + item.quantity +
+                " | Quantity: " + item.quantity +
                 " | " + formatPrice(subtotal) +
                 "%0A";
 
@@ -2861,39 +3935,42 @@ $(document).ready(function() {
 
         message += "%0A--------------------%0A";
 
-        message += "Please share payment and delivery details.";
+        message += "Please confirm availability and delivery details.";
 
         message += "%0APayment contact: 9780654543";
 
 
-        const whatsappURL =
+        const url =
             "https://wa.me/9779780654543?text=" + message;
 
 
-        window.open(whatsappURL,"_blank");
+        window.open(url,"_blank");
 
     });
 
 
-    /* =====================================
+    /* ======================================
        WISHLIST
-       ===================================== */
+    ====================================== */
 
-    $(document).on("click",".wishlist-btn",function() {
+    $(document).on("click",".wishlist",function() {
 
         $(this).toggleClass("active");
 
         const icon = $(this).find("i");
 
+
         if ($(this).hasClass("active")) {
 
-            icon.removeClass("fa-regular").addClass("fa-solid");
+            icon.removeClass("fa-regular")
+                .addClass("fa-solid");
 
             showToast("Added to your favourites!");
 
         } else {
 
-            icon.removeClass("fa-solid").addClass("fa-regular");
+            icon.removeClass("fa-solid")
+                .addClass("fa-regular");
 
             showToast("Removed from favourites.");
 
@@ -2902,176 +3979,69 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
-       MOBILE MENU
-       ===================================== */
-
-    $("#menuToggle").on("click",function() {
-
-        $("#navLinks").toggleClass("show");
-
-        const icon = $(this).find("i");
-
-        icon.toggleClass("fa-bars fa-xmark");
-
-    });
-
-
-    $(".nav-links a").on("click",function() {
-
-        $("#navLinks").removeClass("show");
-
-        $("#menuToggle i")
-            .removeClass("fa-xmark")
-            .addClass("fa-bars");
-
-    });
-
-
-    /* =====================================
-       TOAST MESSAGE
-       ===================================== */
-
-    let toastTimer;
-
-    function showToast(message) {
-
-        $("#toast").text(message).addClass("show");
-
-        clearTimeout(toastTimer);
-
-        toastTimer = setTimeout(function() {
-
-            $("#toast").removeClass("show");
-
-        },2500);
-
-    }
-
-
-    /* =====================================
-       HAIRCARE FINDER
-       ===================================== */
-
-    $("#getRecommendation").on("click",function() {
-
-        const type = $("#hairType").val();
-
-        const concern = $("#hairConcern").val();
-
-        const texture = $("#hairTexture").val();
-
-
-        if (!type || !concern || !texture) {
-
-            showToast("Please answer all three questions.");
-
-            return;
-
-        }
-
-
-        let recommendation = "";
-
-
-        if (concern === "Dandruff") {
-
-            recommendation =
-                "Explore scalp-focused shampoo options. " +
-                "If flaking or itching continues, consider professional advice.";
-
-        }
-
-        else if (concern === "Dryness") {
-
-            recommendation =
-                "Explore hydrating shampoo, conditioner, nourishing hair masks " +
-                "and a suitable hair oil.";
-
-        }
-
-        else if (concern === "Frizz") {
-
-            recommendation =
-                "Explore smoothing conditioner, leave-in serum " +
-                "and nourishing hair masks.";
-
-        }
-
-        else if (concern === "Hair fall") {
-
-            recommendation =
-                "Explore gentle cleansing and scalp-care products. " +
-                "Persistent or sudden hair loss should be discussed with a dermatologist.";
-
-        }
-
-        else if (concern === "Damage") {
-
-            recommendation =
-                "Explore repair shampoo, keratin conditioner " +
-                "and deep-conditioning hair masks.";
-
-        }
-
-        else if (concern === "Oily scalp") {
-
-            recommendation =
-                "Explore a suitable scalp-cleansing shampoo " +
-                "and keep heavier conditioning products on your hair lengths.";
-
-        }
-
-        else {
-
-            recommendation =
-                "Build a simple routine with shampoo, conditioner, " +
-                "a suitable hair mask and a serum if needed.";
-
-        }
-
-
-        $("#quizResult").html(
-
-            "<strong>Your Haircare Match</strong><br>" +
-
-            "Hair type: " + type + "<br>" +
-
-            "Main concern: " + concern + "<br>" +
-
-            "Hair texture: " + texture + "<br><br>" +
-
-            recommendation +
-
-            "<br><br><a href='#products' style='color:#526b4d;font-weight:bold;'>Explore products →</a>"
-
-        ).slideDown();
-
-    });
-
-
-    /* =====================================
-       NEWSLETTER
-       ===================================== */
-
-    $("#newsletterForm").on("submit",function(event) {
+    /* ======================================
+       CUSTOM BOUQUET REQUEST
+    ====================================== */
+
+    $("#customForm").on("submit",function(event) {
 
         event.preventDefault();
 
-        const email = $("#newsletterEmail").val().trim();
 
-        if (!email) return;
+        const name = $("#customName").val().trim();
 
-        showToast("Thank you for subscribing!");
+        const phone = $("#customPhone").val().trim();
 
-        $("#newsletterEmail").val("");
+        const flower = $("#customFlower").val();
+
+        const size = $("#customSize").val();
+
+        const colour = $("#customColour").val();
+
+        const budget = $("#customBudget").val();
+
+        const occasion = $("#customOccasion").val();
+
+        const message = $("#customMessage").val().trim();
+
+
+        const text =
+
+            "Hello ABR Flowers! I would like to request a customised bouquet.%0A%0A" +
+
+            "Name: " + encodeURIComponent(name) + "%0A" +
+
+            "Phone: " + encodeURIComponent(phone) + "%0A" +
+
+            "Preferred flowers: " + encodeURIComponent(flower) + "%0A" +
+
+            "Bouquet size: " + encodeURIComponent(size) + "%0A" +
+
+            "Colour theme: " + encodeURIComponent(colour) + "%0A" +
+
+            "Budget: " + encodeURIComponent(budget) + "%0A" +
+
+            "Occasion: " + encodeURIComponent(occasion) + "%0A" +
+
+            "Special request: " + encodeURIComponent(message);
+
+
+        window.open(
+            "https://wa.me/9779780654543?text=" + text,
+            "_blank"
+        );
+
+
+        showToast("Opening WhatsApp for your custom request.");
+
+        this.reset();
 
     });
 
 
-    /* =====================================
+    /* ======================================
        CONTACT FORM
-       ===================================== */
+    ====================================== */
 
     $("#contactForm").on("submit",function(event) {
 
@@ -3087,19 +4057,24 @@ $(document).ready(function() {
         const message = $("#contactMessage").val().trim();
 
 
-        const whatsappMessage =
-            "Hello ABR Haircare!%0A%0A" +
+        const text =
+
+            "Hello ABR Flowers!%0A%0A" +
+
             "Name: " + encodeURIComponent(name) + "%0A" +
+
             "Email: " + encodeURIComponent(email) + "%0A" +
+
             "Subject: " + encodeURIComponent(subject) + "%0A" +
+
             "Message: " + encodeURIComponent(message);
 
 
-        const url =
-            "https://wa.me/9779780654543?text=" + whatsappMessage;
+        window.open(
+            "https://wa.me/9779780654543?text=" + text,
+            "_blank"
+        );
 
-
-        window.open(url,"_blank");
 
         showToast("Opening WhatsApp to send your message.");
 
@@ -3108,9 +4083,9 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
+    /* ======================================
        FOOTER CATEGORY LINKS
-       ===================================== */
+    ====================================== */
 
     $("[data-footer-category]").on("click",function() {
 
@@ -3128,16 +4103,163 @@ $(document).ready(function() {
     });
 
 
-    /* =====================================
+    /* ======================================
+       FAQ ACCORDION
+    ====================================== */
+
+    $(".faq-question").on("click",function() {
+
+        const answer = $(this).next(".faq-answer");
+
+        const icon = $(this).find("i");
+
+
+        $(".faq-answer").not(answer).slideUp();
+
+        $(".faq-question i")
+            .not(icon)
+            .removeClass("fa-minus")
+            .addClass("fa-plus");
+
+
+        answer.slideToggle();
+
+
+        icon.toggleClass("fa-plus fa-minus");
+
+    });
+
+
+    /* ======================================
+       GALLERY LIGHTBOX
+    ====================================== */
+
+    $(".gallery-item img").on("click",function() {
+
+        const source = $(this).attr("src");
+
+        $("#lightboxImage").attr("src",source);
+
+        $("#lightbox").css("display","flex").hide().fadeIn(200);
+
+        $("body").css("overflow","hidden");
+
+    });
+
+
+    $("#lightboxClose").on("click",function() {
+
+        $("#lightbox").fadeOut(200);
+
+        $("body").css("overflow","");
+
+    });
+
+
+    $("#lightbox").on("click",function(event) {
+
+        if (event.target === this) {
+
+            $(this).fadeOut(200);
+
+            $("body").css("overflow","");
+
+        }
+
+    });
+
+
+    /* ======================================
+       NEWSLETTER
+    ====================================== */
+
+    $("#newsletterForm").on("submit",function(event) {
+
+        event.preventDefault();
+
+        const email = $("#newsletterEmail").val().trim();
+
+        if (!email) return;
+
+        showToast("Thank you for joining ABR Flowers!");
+
+        this.reset();
+
+    });
+
+
+    /* ======================================
+       MOBILE NAVIGATION
+    ====================================== */
+
+    $("#menuToggle").on("click",function() {
+
+        $("#navLinks").toggleClass("show");
+
+        $(this).find("i").toggleClass("fa-bars fa-xmark");
+
+    });
+
+
+    $(".nav-links a").on("click",function() {
+
+        $("#navLinks").removeClass("show");
+
+        $("#menuToggle i")
+            .removeClass("fa-xmark")
+            .addClass("fa-bars");
+
+    });
+
+
+    /* ======================================
+       TOAST MESSAGE
+    ====================================== */
+
+    function showToast(message) {
+
+        $("#toast").text(message).addClass("show");
+
+        clearTimeout(toastTimer);
+
+        toastTimer = setTimeout(function() {
+
+            $("#toast").removeClass("show");
+
+        },2500);
+
+    }
+
+
+    /* ======================================
        CURRENT YEAR
-       ===================================== */
+    ====================================== */
 
     $("#year").text(new Date().getFullYear());
 
 
-    /* =====================================
+    /* ======================================
+       KEYBOARD SUPPORT
+    ====================================== */
+
+    $(document).on("keydown",function(event) {
+
+        if (event.key === "Escape") {
+
+            closeCart();
+
+            $("#lightbox").fadeOut(200);
+
+            $("body").css("overflow","");
+
+        }
+
+    });
+
+
+    /* ======================================
        INITIALISE WEBSITE
-       ===================================== */
+    ====================================== */
 
     displayProducts();
 
